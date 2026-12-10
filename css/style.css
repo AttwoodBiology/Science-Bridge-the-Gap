@@ -249,8 +249,10 @@ html { scroll-behavior: smooth; }
 .flipbook { margin: 1rem 0; }
 .fb-stage { position: relative; perspective: 1400px; cursor: pointer; outline: none; }
 .fb-stage:focus-visible { box-shadow: 0 0 0 3px #f2a900; border-radius: 14px; }
-.fb-page { display: none; background: #fffdf7; border: 2px solid #c9b98f; border-radius: 6px 14px 14px 6px; padding: 1rem 1.3rem 1.2rem; box-shadow: inset 12px 0 18px -14px rgba(0,0,0,.35), 0 6px 16px rgba(15,47,102,.15); transform-origin: left center; backface-visibility: hidden; min-height: 330px; }
-.fb-page.active { display: block; }
+.fb-page { display: block; margin-bottom: 1rem; background: #fffdf7; border: 2px solid #c9b98f; border-radius: 6px 14px 14px 6px; padding: 1rem 1.3rem 1.2rem; box-shadow: inset 12px 0 18px -14px rgba(0,0,0,.35), 0 6px 16px rgba(15,47,102,.15); transform-origin: left center; backface-visibility: hidden; min-height: 330px; }
+.flipbook.ready .fb-page { display: none; margin-bottom: 0; }
+.flipbook.ready .fb-page.active { display: block; }
+.flipbook:not(.ready) .fb-nav, .flipbook:not(.ready) + .fb-hint { display: none; }
 .fb-page.on-top, .fb-page.under { position: absolute; inset: 0; }
 .fb-page.on-top { z-index: 2; }
 .fb-page.under { z-index: 1; }
