@@ -218,6 +218,7 @@
       if (e.key === "ArrowRight" || e.key === "Enter" || e.key === " ") { e.preventDefault(); go(cur + 1); }
       if (e.key === "ArrowLeft") { e.preventDefault(); go(cur - 1); }
     });
+    book.classList.add("ready");
     update();
   }
 
