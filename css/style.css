@@ -243,3 +243,31 @@ html { scroll-behavior: smooth; }
 .eq-pools .eq-card { font-size: .85rem; padding: .3rem .6rem; }
 .eq-row { grid-template-columns: 84px 1fr 1.6fr; }
 .eq-pic svg { width: 70px; height: 70px; }
+#lab-sim, #hr-video { scroll-margin-top: 1rem; }
+
+/* Hazard and risk flip book */
+.flipbook { margin: 1rem 0; }
+.fb-stage { position: relative; perspective: 1400px; cursor: pointer; outline: none; }
+.fb-stage:focus-visible { box-shadow: 0 0 0 3px #f2a900; border-radius: 14px; }
+.fb-page { display: none; background: #fffdf7; border: 2px solid #c9b98f; border-radius: 6px 14px 14px 6px; padding: 1rem 1.3rem 1.2rem; box-shadow: inset 12px 0 18px -14px rgba(0,0,0,.35), 0 6px 16px rgba(15,47,102,.15); transform-origin: left center; backface-visibility: hidden; min-height: 330px; }
+.fb-page.active { display: block; }
+.fb-page.on-top, .fb-page.under { position: absolute; inset: 0; }
+.fb-page.on-top { z-index: 2; }
+.fb-page.under { z-index: 1; }
+.fb-page.turn-out { animation: fb-out .65s ease-in forwards; }
+.fb-page.turn-in { animation: fb-in .65s ease-out forwards; }
+@keyframes fb-out { from { transform: rotateY(0); } to { transform: rotateY(-100deg); box-shadow: -20px 0 30px rgba(0,0,0,.25); } }
+@keyframes fb-in { from { transform: rotateY(-100deg); } to { transform: rotateY(0); } }
+.fb-kicker { margin: 0; color: #8a7a52; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; font-size: .8rem; }
+.fb-emoji { font-size: 3rem; text-align: center; line-height: 1.2; }
+.fb-row { display: block; border-radius: 10px; padding: .55rem .9rem; margin: .5rem 0; }
+.fb-label { display: block; font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; opacity: .8; }
+.fb-text { display: block; font-size: 1.15rem; font-weight: 700; }
+.fb-hazard { background: #fff1f0; border: 2px solid #e57373; }
+.fb-risk { background: #e3eeff; border: 2px solid #4f9cf9; }
+.fb-control { background: #e8f8f0; border: 2px solid #19a974; }
+.fb-summary table { margin: .5rem 0 0; }
+.fb-nav { display: flex; align-items: center; justify-content: space-between; gap: .7rem; margin-top: .7rem; }
+.fb-nav span { font-weight: 700; color: #0f2f66; }
+.fb-nav .btn:disabled { opacity: .4; cursor: default; }
+@media (prefers-reduced-motion: reduce) { .fb-page.turn-out, .fb-page.turn-in { animation-duration: .01s; } }

@@ -179,6 +179,48 @@
     });
   }
 
+
+  // ---------- Activity 2: hazard and risk flip book ----------
+  var book = document.getElementById("hr-book");
+  if (book) {
+    var stage = book.querySelector(".fb-stage");
+    var pages = Array.prototype.slice.call(book.querySelectorAll(".fb-page"));
+    var prev = document.getElementById("fb-prev");
+    var next = document.getElementById("fb-next");
+    var count = document.getElementById("fb-count");
+    var cur = 0, busy = false;
+    function update() {
+      count.textContent = "Page " + (cur + 1) + " of " + pages.length;
+      prev.disabled = cur === 0;
+      next.disabled = cur === pages.length - 1;
+    }
+    function go(to) {
+      if (busy || to < 0 || to >= pages.length || to === cur) { return; }
+      var from = pages[cur], into = pages[to], forward = to > cur;
+      busy = true;
+      into.classList.add("active");
+      var mover = forward ? from : into;
+      mover.classList.add(forward ? "turn-out" : "turn-in");
+      // the page being turned sits on top while it moves
+      if (forward) { from.classList.add("on-top"); } else { into.classList.add("on-top"); from.classList.add("under"); }
+      setTimeout(function () {
+        from.classList.remove("active", "turn-out", "on-top", "under");
+        into.classList.remove("turn-in", "on-top");
+        cur = to;
+        busy = false;
+        update();
+      }, 650);
+    }
+    next.addEventListener("click", function () { go(cur + 1); });
+    prev.addEventListener("click", function () { go(cur - 1); });
+    stage.addEventListener("click", function () { go(cur + 1); });
+    stage.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowRight" || e.key === "Enter" || e.key === " ") { e.preventDefault(); go(cur + 1); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); go(cur - 1); }
+    });
+    update();
+  }
+
   // ---------- Activity 2: Hazard or risk? ----------
   var dd = document.getElementById("hazard-risk-sort");
   if (dd) {
