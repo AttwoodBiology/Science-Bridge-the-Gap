@@ -1,1 +1,12 @@
-# Science-Bridge-the-Gap
+# Science Bridge the Gap
+
+A website of 8 self-guided science lessons to help Year 6 students get ready for Year 7.
+
+The site is plain HTML and CSS with no build step, published with GitHub Pages from the `main` branch.
+
+- `index.html`: home page with links to every lesson
+- `lessons/lesson-1.html` to `lessons/lesson-8.html`: one page per lesson
+- `css/style.css`: shared styling
+- `js/progress.js`: remembers which lessons a student has finished (stored only in their own browser)
+
+To edit a lesson, open its file in `lessons/` and replace the placeholder text in each section.
