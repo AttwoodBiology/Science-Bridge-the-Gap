@@ -151,3 +151,95 @@ body.theme-lab th { background: #dbe9ff; }
 .hazard-pop.below { position: relative; width: auto; margin: .5rem; box-shadow: none; }
 /* Let the lab picture use more of the screen than the text column */
 .scene-wrap { --scene-w: min(1150px, 94vw); width: var(--scene-w); left: 50%; margin-left: calc(var(--scene-w) / -2); }
+
+/* Hazard or risk? */
+.hr-defs { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin: 1rem 0; }
+.hr-def { border-radius: 12px; padding: .8rem 1rem; }
+.hr-def h3 { margin: 0 0 .3rem; }
+.hr-def p { margin: .3rem 0; }
+.hazard-def { background: #fff1f0; border: 2px solid #e57373; }
+.risk-def { background: #e3eeff; border: 2px solid #4f9cf9; }
+.dd-pool { list-style: none; margin: 1rem 0; padding: .7rem; min-height: 3.5rem; display: flex; flex-wrap: wrap; gap: .5rem; background: #f3f7fd; border: 2px dashed #b9cdea; border-radius: 12px; }
+.dd-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.dd-col { border-radius: 12px; padding: .7rem; min-height: 12rem; cursor: pointer; transition: box-shadow .15s; }
+.dd-col h4 { margin: 0; font-size: 1.15rem; }
+.dd-hint { margin: 0 0 .5rem; font-size: .85rem; color: var(--muted); }
+.hazard-col { background: #fff1f0; border: 3px solid #e57373; }
+.risk-col { background: #e3eeff; border: 3px solid #4f9cf9; }
+.dd-col.over, .dd-pool.over { box-shadow: 0 0 0 4px #f2a900; }
+.dd-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .5rem; min-height: 6rem; }
+.dd-card { background: #fff; border: 2px solid #9fb3cf; border-radius: 10px; padding: .45rem .8rem; cursor: grab; user-select: none; touch-action: none; font-weight: 600; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.dd-card:hover { border-color: #2a6fdb; }
+.dd-card.selected { border-color: #f2a900; box-shadow: 0 0 0 3px #ffe08a; }
+.dd-card.dragging { opacity: .35; }
+.dd-card.ok { border-color: var(--accent); background: #e8f8f0; }
+.dd-card.ok::after { content: " ✓"; color: var(--accent); }
+.dd-card.wrong { border-color: #d9534f; background: #fdecec; }
+.dd-card.wrong::after { content: " ✗"; color: #d9534f; }
+.dd-ghost { position: fixed; z-index: 50; pointer-events: none; cursor: grabbing; box-shadow: 0 8px 20px rgba(0,0,0,.25); transform: rotate(-2deg); }
+#dd-result { font-weight: 700; color: #0f2f66; }
+@media (max-width: 520px) { .dd-columns { grid-template-columns: 1fr; } }
+
+/* Need more help + resources */
+.help-row { display: flex; flex-wrap: wrap; gap: .7rem; }
+.btn.help { background: #f2a900; color: #1d2433; }
+.btn.help:hover { background: #ffc233; }
+.box.resources { border-left-color: #f2a900; }
+.video-wrap { position: relative; padding-top: 56.25%; border-radius: 12px; overflow: hidden; background: #0f2f66; }
+.video-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+html { scroll-behavior: smooth; }
+#lab-video { scroll-margin-top: 1rem; }
+
+/* Lab equipment matching */
+.eq-pools { display: grid; grid-template-columns: 1fr 1.6fr; gap: 1rem; }
+.eq-pools h3 { margin: .5rem 0 0; font-size: 1.05rem; }
+.eq-pool { min-height: 5rem; }
+.eq-table { list-style: none; padding: 0; margin: 1rem 0; display: flex; flex-direction: column; gap: .6rem; }
+.eq-row { display: grid; grid-template-columns: 110px 1fr 1.6fr; gap: .6rem; align-items: stretch; }
+.eq-pic { position: relative; background: #fff; border: 2px solid #b9cdea; border-radius: 12px; display: flex; align-items: center; justify-content: center; }
+.eq-pic svg { width: 90px; height: 90px; }
+.eq-num { position: absolute; top: 4px; left: 6px; background: #1d4fa0; color: #fff; border-radius: 999px; width: 1.5rem; height: 1.5rem; font-size: .8rem; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.eq-slot { position: relative; border: 2px dashed #9fb3cf; border-radius: 12px; background: #f6f9ff; min-height: 3.4rem; padding: .4rem; display: flex; align-items: center; cursor: pointer; }
+.eq-slot .slot-label { color: #9aa8bd; font-size: .85rem; font-style: italic; pointer-events: none; }
+.eq-slot .eq-card ~ .slot-label, .eq-slot .slot-label:has(~ .eq-card) { display: none; }
+.eq-slot .eq-card { width: 100%; }
+.eq-slot.over { box-shadow: 0 0 0 4px #f2a900; }
+.eq-card { font-weight: 600; font-size: .92rem; }
+@media (max-width: 700px) {
+  .eq-pools { grid-template-columns: 1fr; }
+  .eq-row { grid-template-columns: 80px 1fr; }
+  .eq-row .eq-slot[data-accept="use"] { grid-column: 2; }
+  .eq-pic { grid-row: span 2; }
+  .eq-pic svg { width: 64px; height: 64px; }
+}
+
+/* Build the apparatus */
+.build { display: grid; grid-template-columns: 220px 1fr; gap: 1rem; align-items: start; }
+.build-tray { flex-direction: column; flex-wrap: nowrap; margin: 0; }
+.build-card { display: flex; align-items: center; gap: .5rem; padding: .3rem .6rem; }
+.build-pic svg { width: 46px; height: 46px; display: block; }
+.build-card.used { opacity: .35; cursor: default; text-decoration: line-through; }
+.build-area { background: linear-gradient(#eef4ff, #dbe9ff); border: 3px solid #1d4fa0; border-radius: 14px; padding: .5rem; cursor: pointer; }
+.build-area svg { display: block; width: 100%; max-width: 420px; margin: 0 auto; }
+.build-area.over { box-shadow: 0 0 0 4px #f2a900; }
+.build-part { opacity: 0; transition: opacity .4s; }
+.build-part.shown { opacity: 1; }
+.build-msg { margin: .5rem 0 0; font-weight: 700; color: #0f2f66; text-align: center; }
+.build-msg.good { color: #11744e; }
+.build-msg.hint { color: #b26a00; }
+.build-msg.done { color: #11744e; background: #e8f8f0; border-radius: 10px; padding: .5rem; }
+.build-steps { grid-column: 1 / -1; margin: 0; }
+.build-steps li { margin-bottom: .3rem; }
+.build > p { grid-column: 1 / -1; margin: 0; }
+.shake { animation: shake .35s; }
+@keyframes shake { 25% { transform: translateX(-6px); } 50% { transform: translateX(6px); } 75% { transform: translateX(-3px); } }
+@media (max-width: 640px) {
+  .build { grid-template-columns: 1fr; }
+  .build-tray { flex-direction: row; flex-wrap: wrap; }
+}
+/* Keep the equipment cards in view while scrolling down the table */
+.eq-pools { position: sticky; top: 0; z-index: 4; background: #fff; padding: .3rem .5rem .5rem; margin: 0 -.5rem; border-bottom: 2px solid #dbe5f3; max-height: 48vh; overflow-y: auto; }
+.eq-pools .dd-pool { margin: .4rem 0 0; padding: .4rem; gap: .35rem; min-height: 2.6rem; }
+.eq-pools .eq-card { font-size: .85rem; padding: .3rem .6rem; }
+.eq-row { grid-template-columns: 84px 1fr 1.6fr; }
+.eq-pic svg { width: 70px; height: 70px; }

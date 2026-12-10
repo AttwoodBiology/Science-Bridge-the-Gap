@@ -32,6 +32,17 @@
     <p class="intro">In secondary school you will do science in a real laboratory (lab for short). Labs are exciting places, but they have hazards. This lesson shows you how scientists stay safe.</p>
 
 
+    <section class="box objectives">
+      <h2>🎯 What you will learn</h2>
+      <p>By the end of this lesson you will be able to:</p>
+      <ul>
+        <li>explain the difference between a <strong>hazard</strong> and a <strong>risk</strong></li>
+        <li>spot <strong>hazards</strong> in a lab and say why they are dangerous</li>
+        <li>name common pieces of lab <strong>equipment</strong> and say what they are used for</li>
+        <li>remember the most important lab safety rules</li>
+      </ul>
+    </section>
+
     <section class="box activity" id="spot-the-hazards">
       <h2>🔍 Activity 1: Spot the hazards</h2>
       <p>Welcome to the lab! But wait... this lab is <strong>not</strong> safe. Look carefully at the picture and <strong>click on everything that is unsafe</strong>. Each time you find one, a red ring will appear and a box will tell you what the problem is.</p>
@@ -224,11 +235,76 @@
       </div>
       <p id="hazard-count" aria-live="polite"></p>
       <details class="answer"><summary>Hazards you have found so far</summary><div><ol id="hazard-found"></ol></div></details>
-      <p><button type="button" class="btn secondary" id="hazard-reveal">I'm stuck: show me all the hazards</button></p>
+      <p class="help-row">
+        <button type="button" class="btn secondary" id="hazard-reveal">I'm stuck: show me all the hazards</button>
+        <a class="btn help" href="#lab-video">🎬 Need more help? Watch a video</a>
+      </p>
+    </section>
+
+    <section class="box activity" id="hazard-or-risk">
+      <h2>⚖️ Activity 2: Hazard or risk?</h2>
+      <p>Scientists use two important words when they talk about safety. They sound similar, but they mean different things.</p>
+      <div class="hr-defs">
+        <div class="hr-def hazard-def">
+          <h3>⚠️ Hazard</h3>
+          <p>A hazard is <strong>something that could cause harm</strong>.</p>
+          <p>It is a <em>thing</em>: an object, a chemical or a situation.</p>
+        </div>
+        <div class="hr-def risk-def">
+          <h3>🎲 Risk</h3>
+          <p>A risk is <strong>the chance that a hazard will actually cause harm</strong>.</p>
+          <p>A risk can be high or low, depending on what you do.</p>
+        </div>
+      </div>
+      <h3>Some examples</h3>
+      <table>
+        <tr><th>Hazard (the thing)</th><th>Risk (the chance of harm)</th><th>How we make the risk smaller</th></tr>
+        <tr><td>A shark in the sea</td><td>The chance of being bitten</td><td>Stay on the beach! The shark is still there, but the risk is now very low.</td></tr>
+        <tr><td>Acid</td><td>The chance of it splashing in your eyes</td><td>Wear goggles over your eyes.</td></tr>
+        <tr><td>A Bunsen burner flame</td><td>The chance of your hair catching fire</td><td>Tie long hair back.</td></tr>
+        <tr><td>A bag on the floor</td><td>The chance of someone tripping over it</td><td>Put bags under the bench.</td></tr>
+      </table>
+      <p class="tip">💡 We can't always get rid of a <strong>hazard</strong>. Scientists still need acid and flames! But we can make the <strong>risk</strong> smaller by being careful. The things we do to lower the risk are called <strong>control measures</strong>.</p>
+
+      <h3>Sort them!</h3>
+      <p>Drag each card into the <strong>Hazard</strong> column or the <strong>Risk</strong> column. On a tablet or phone you can also tap a card, then tap the column you want to put it in. When you have sorted them all, press <strong>Check my answers</strong>.</p>
+      <div class="dd" id="hazard-risk-sort">
+        <ul class="dd-pool" data-zone="pool" aria-label="Cards to sort">
+          <li class="dd-card" tabindex="0" data-type="risk">The chance of burning your fingers on the tripod</li>
+          <li class="dd-card" tabindex="0" data-type="risk">The chance of swallowing something harmful</li>
+          <li class="dd-card" tabindex="0" data-type="hazard">A wet floor</li>
+          <li class="dd-card" tabindex="0" data-type="risk">The chance of your hair catching fire</li>
+          <li class="dd-card" tabindex="0" data-type="risk">The chance of cutting your hand</li>
+          <li class="dd-card" tabindex="0" data-type="hazard">A Bunsen burner flame</li>
+          <li class="dd-card" tabindex="0" data-type="risk">The chance of slipping over</li>
+          <li class="dd-card" tabindex="0" data-type="hazard">A hot tripod</li>
+          <li class="dd-card" tabindex="0" data-type="hazard">Acid</li>
+          <li class="dd-card" tabindex="0" data-type="risk">The chance of acid splashing in your eyes</li>
+          <li class="dd-card" tabindex="0" data-type="hazard">Broken glass</li>
+          <li class="dd-card" tabindex="0" data-type="hazard">A toxic chemical</li>
+        </ul>
+        <div class="dd-columns">
+          <div class="dd-col hazard-col" data-zone="hazard" tabindex="0" role="group" aria-label="Hazard column">
+            <h4>⚠️ Hazard</h4>
+            <p class="dd-hint">Something that could cause harm</p>
+            <ul class="dd-list"></ul>
+          </div>
+          <div class="dd-col risk-col" data-zone="risk" tabindex="0" role="group" aria-label="Risk column">
+            <h4>🎲 Risk</h4>
+            <p class="dd-hint">The chance of harm happening</p>
+            <ul class="dd-list"></ul>
+          </div>
+        </div>
+        <div class="risk-actions">
+          <button type="button" class="btn" id="dd-check">Check my answers</button>
+          <button type="button" class="btn secondary" id="dd-reset">Start again</button>
+        </div>
+        <p id="dd-result" aria-live="polite"></p>
+      </div>
     </section>
 
     <section class="box activity" id="risky-or-not">
-      <h2>🤔 Activity 2: Risky or not?</h2>
+      <h2>🤔 Activity 3: Risky or not?</h2>
       <p>Some of these things are <strong>risky</strong> in a lab and some are <strong>safe</strong>. Click on all the ones you think are <strong>risky</strong>. Click again if you change your mind. When you are ready, press <strong>Check my answers</strong>.</p>
       <ul class="risk-grid" id="risk-sorter">
           <li><button type="button" class="risk-item" data-risky="yes" data-why="You could trip, bump into someone or knock over equipment. Always walk.">Running across the lab<span class="why" hidden></span></button></li>
@@ -253,16 +329,138 @@
       <p id="risk-result" aria-live="polite"></p>
     </section>
 
-    <section class="box objectives">
-      <h2>🎯 What you will learn</h2>
-      <p>By the end of this lesson you will be able to:</p>
-      <ul>
-        <li>explain the difference between a <strong>hazard</strong> and a <strong>risk</strong></li>
-        <li>recognise common <strong>hazard symbols</strong> and say what they mean</li>
-        <li>name some common pieces of lab <strong>equipment</strong></li>
-        <li>remember the most important lab safety rules</li>
-      </ul>
+    <section class="box activity" id="lab-equipment">
+      <h2>🧪 Activity 4: Get to know the lab equipment</h2>
+      <p>In secondary school you will use lots of new equipment. Scientists need to know what each piece is called and what it is for, so they can choose the right one.</p>
+      <p>Look at each picture. Drag the correct <strong>name</strong> and the correct <strong>use</strong> into the boxes next to it. On a tablet or phone, tap a card and then tap the box. When you have filled every box, press <strong>Check my answers</strong>.</p>
+      <div class="eq" id="equipment-match">
+        <div class="eq-pools">
+          <div>
+            <h3>Names</h3>
+            <ul class="dd-pool eq-pool" data-zone="pool" data-accept="name" aria-label="Name cards">
+          <li class="dd-card eq-card" tabindex="0" data-kind="name" data-id="testtube">Test tube</li>
+          <li class="dd-card eq-card" tabindex="0" data-kind="name" data-id="bunsen">Bunsen burner</li>
+          <li class="dd-card eq-card" tabindex="0" data-kind="name" data-id="tripod">Tripod and gauze</li>
+          <li class="dd-card eq-card" tabindex="0" data-kind="name" data-id="beaker">Beaker</li>
+          <li class="dd-card eq-card" tabindex="0" data-kind="name" data-id="thermometer">Thermometer</li>
+          <li class="dd-card eq-card" tabindex="0" data-kind="name" data-id="cylinder">Measuring cylinder</li>
+          <li class="dd-card eq-card" tabindex="0" data-kind="name" data-id="mat">Heat-proof mat</li>
+          <li class="dd-card eq-card" tabindex="0" data-kind="name" data-id="rack">Test tube rack</li>
+          <li class="dd-card eq-card" tabindex="0" data-kind="name" data-id="tongs">Tongs</li>
+          <li class="dd-card eq-card" tabindex="0" data-kind="name" data-id="flask">Conical flask</li>
+            </ul>
+          </div>
+          <div>
+            <h3>What it is used for</h3>
+            <ul class="dd-pool eq-pool" data-zone="pool" data-accept="use" aria-label="Use cards">
+          <li class="dd-card eq-card" tabindex="0" data-kind="use" data-id="rack">Holds test tubes upright so they don&#x27;t fall over.</li>
+          <li class="dd-card eq-card" tabindex="0" data-kind="use" data-id="beaker">Holds and mixes liquids. It has a lip so you can pour.</li>
+          <li class="dd-card eq-card" tabindex="0" data-kind="use" data-id="tripod">Holds a beaker safely above a Bunsen burner.</li>
+          <li class="dd-card eq-card" tabindex="0" data-kind="use" data-id="tongs">Pick up and hold hot objects so you don&#x27;t burn your fingers.</li>
+          <li class="dd-card eq-card" tabindex="0" data-kind="use" data-id="thermometer">Measures temperature.</li>
+          <li class="dd-card eq-card" tabindex="0" data-kind="use" data-id="bunsen">Burns gas to make a flame for heating things.</li>
+          <li class="dd-card eq-card" tabindex="0" data-kind="use" data-id="testtube">Used to carry out reactions with small amounts of chemicals.</li>
+          <li class="dd-card eq-card" tabindex="0" data-kind="use" data-id="flask">Swirling and mixing liquids. The narrow neck stops splashes.</li>
+          <li class="dd-card eq-card" tabindex="0" data-kind="use" data-id="cylinder">Measures the volume of a liquid accurately.</li>
+          <li class="dd-card eq-card" tabindex="0" data-kind="use" data-id="mat">Goes under the Bunsen burner to protect the bench.</li>
+            </ul>
+          </div>
+        </div>
+        <ol class="eq-table">
+          <li class="eq-row">
+            <div class="eq-pic"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g><rect x="32" y="69" width="56" height="35" fill="#7fb2ff" opacity=".85"/><path d="M28 34 L32 38 L32 104 L88 104 L88 34" fill="#eaf4ff" fill-opacity=".35" stroke="#1d2433" stroke-width="2.5" stroke-linejoin="round"/><path d="M37 51.5 h8 M37 69 h8" stroke="#1d2433" stroke-width="1.5"/></g></svg><span class="eq-num">1</span></div>
+            <div class="eq-slot" data-zone="slot" data-accept="name" data-answer="beaker" tabindex="0" aria-label="Name for picture 1"><span class="slot-label">Name</span></div>
+            <div class="eq-slot" data-zone="slot" data-accept="use" data-answer="beaker" tabindex="0" aria-label="Use for picture 1"><span class="slot-label">What it is used for</span></div>
+          </li>
+          <li class="eq-row">
+            <div class="eq-pic"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M52 14 V92 a8 8 0 0 0 16 0 V14" fill="#f4faff" stroke="#1d2433" stroke-width="2.5"/><path d="M47 14 h26" stroke="#1d2433" stroke-width="2.5" stroke-linecap="round"/><path d="M53 62 V92 a7 7 0 0 0 14 0 V62 Z" fill="#ffb74d"/></svg><span class="eq-num">2</span></div>
+            <div class="eq-slot" data-zone="slot" data-accept="name" data-answer="testtube" tabindex="0" aria-label="Name for picture 2"><span class="slot-label">Name</span></div>
+            <div class="eq-slot" data-zone="slot" data-accept="use" data-answer="testtube" tabindex="0" aria-label="Use for picture 2"><span class="slot-label">What it is used for</span></div>
+          </li>
+          <li class="eq-row">
+            <div class="eq-pic"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0 0) scale(1)"><rect x="16" y="78" width="84" height="8" fill="#c58b4e" stroke="#1d2433" stroke-width="2"/><rect x="16" y="94" width="84" height="6" fill="#c58b4e" stroke="#1d2433" stroke-width="2"/><path d="M26 52 V90 a5 5 0 0 0 10 0 V52" fill="#f4faff" stroke="#1d2433" stroke-width="2"/><path d="M27 74 V90 a4 4 0 0 0 8 0 V74 Z" fill="#ff8a80"/><path d="M44 52 V90 a5 5 0 0 0 10 0 V52" fill="#f4faff" stroke="#1d2433" stroke-width="2"/><path d="M45 74 V90 a4 4 0 0 0 8 0 V74 Z" fill="#ffe082"/><path d="M62 52 V90 a5 5 0 0 0 10 0 V52" fill="#f4faff" stroke="#1d2433" stroke-width="2"/><path d="M63 74 V90 a4 4 0 0 0 8 0 V74 Z" fill="#80d8ff"/><path d="M80 52 V90 a5 5 0 0 0 10 0 V52" fill="#f4faff" stroke="#1d2433" stroke-width="2"/><path d="M81 74 V90 a4 4 0 0 0 8 0 V74 Z" fill="#b9f6ca"/></g></svg><span class="eq-num">3</span></div>
+            <div class="eq-slot" data-zone="slot" data-accept="name" data-answer="rack" tabindex="0" aria-label="Name for picture 3"><span class="slot-label">Name</span></div>
+            <div class="eq-slot" data-zone="slot" data-accept="use" data-answer="rack" tabindex="0" aria-label="Use for picture 3"><span class="slot-label">What it is used for</span></div>
+          </li>
+          <li class="eq-row">
+            <div class="eq-pic"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g><path d="M48 20 L48 50 L21 104 L99 104 L72 50 L72 20 Z" fill="#eaf4ff" fill-opacity=".4" stroke="#1d2433" stroke-width="2.5" stroke-linejoin="round"/><path d="M34.5 77 L24 102 L96 102 L85.5 77 Z" fill="#6fdc8c"/><path d="M43.5 20 h33" stroke="#1d2433" stroke-width="2.5" stroke-linecap="round"/></g></svg><span class="eq-num">4</span></div>
+            <div class="eq-slot" data-zone="slot" data-accept="name" data-answer="flask" tabindex="0" aria-label="Name for picture 4"><span class="slot-label">Name</span></div>
+            <div class="eq-slot" data-zone="slot" data-accept="use" data-answer="flask" tabindex="0" aria-label="Use for picture 4"><span class="slot-label">What it is used for</span></div>
+          </li>
+          <li class="eq-row">
+            <div class="eq-pic"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M30 106 h60" stroke="#1d2433" stroke-width="4" stroke-linecap="round"/><path d="M48 14 v88 h24 v-88" fill="#f4faff" stroke="#1d2433" stroke-width="2.5"/><rect x="49" y="50" width="22" height="52" fill="#9fd1ff"/><path d="M44 14 l4 -4 M48 30 h10 M48 46 h10 M48 62 h10 M48 78 h10 M48 94 h10" stroke="#1d2433" stroke-width="2"/></svg><span class="eq-num">5</span></div>
+            <div class="eq-slot" data-zone="slot" data-accept="name" data-answer="cylinder" tabindex="0" aria-label="Name for picture 5"><span class="slot-label">Name</span></div>
+            <div class="eq-slot" data-zone="slot" data-accept="use" data-answer="cylinder" tabindex="0" aria-label="Use for picture 5"><span class="slot-label">What it is used for</span></div>
+          </li>
+          <li class="eq-row">
+            <div class="eq-pic"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g><rect x="29" y="99.6" width="52" height="10.4" rx="2" fill="#37474f" stroke="#1d2433" stroke-width="2"/><rect x="47.2" y="50.2" width="15.6" height="52" fill="#90a4ae" stroke="#1d2433" stroke-width="2"/><rect x="43.3" y="81.4" width="23.4" height="9.1" fill="#607d8b" stroke="#1d2433" stroke-width="2"/><path d="M81 104.8 q20 0 26 10" fill="none" stroke="#ff7043" stroke-width="5.2"/><path d="M55 50.2 C39.4 32 49.8 11.2 55 -7 C60.2 11.2 70.6 32 55 50.2 Z" fill="#4f8df7" stroke="#1d4fa0" stroke-width="1.5"/><path d="M55 48.2 C48.5 37.2 52.4 26.8 55 19 C57.6 26.8 61.5 37.2 55 48.2 Z" fill="#cfe5ff"/></g></svg><span class="eq-num">6</span></div>
+            <div class="eq-slot" data-zone="slot" data-accept="name" data-answer="bunsen" tabindex="0" aria-label="Name for picture 6"><span class="slot-label">Name</span></div>
+            <div class="eq-slot" data-zone="slot" data-accept="use" data-answer="bunsen" tabindex="0" aria-label="Use for picture 6"><span class="slot-label">What it is used for</span></div>
+          </li>
+          <li class="eq-row">
+            <div class="eq-pic"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g><path d="M21.6 108 L31.2 24.8 M98.4 108 L88.8 24.8 M60 104 L60 24.8" stroke="#455a64" stroke-width="6.4"/><rect x="18.4" y="18.4" width="83.2" height="8" fill="#9e9e9e" stroke="#1d2433" stroke-width="1.5"/></g><rect x="14" y="20" width="92" height="8" fill="none" stroke="#9e9e9e" stroke-width="2"/><path d="M20 20 v8 M30 20 v8 M40 20 v8 M50 20 v8 M60 20 v8 M70 20 v8 M80 20 v8 M90 20 v8 M100 20 v8" stroke="#9e9e9e" stroke-width="1.5"/><text x="60" y="15" font-family="Arial" font-size="9" text-anchor="middle" fill="#455a64">gauze</text></svg><span class="eq-num">7</span></div>
+            <div class="eq-slot" data-zone="slot" data-accept="name" data-answer="tripod" tabindex="0" aria-label="Name for picture 7"><span class="slot-label">Name</span></div>
+            <div class="eq-slot" data-zone="slot" data-accept="use" data-answer="tripod" tabindex="0" aria-label="Use for picture 7"><span class="slot-label">What it is used for</span></div>
+          </li>
+          <li class="eq-row">
+            <div class="eq-pic"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M14 80 L40 56 H106 L80 80 Z" fill="#cfd8dc" stroke="#1d2433" stroke-width="2.5" stroke-linejoin="round"/><path d="M14 80 v8 h66 v-8 M80 88 L106 64 V56" fill="#90a4ae" stroke="#1d2433" stroke-width="2.5" stroke-linejoin="round"/></svg><span class="eq-num">8</span></div>
+            <div class="eq-slot" data-zone="slot" data-accept="name" data-answer="mat" tabindex="0" aria-label="Name for picture 8"><span class="slot-label">Name</span></div>
+            <div class="eq-slot" data-zone="slot" data-accept="use" data-answer="mat" tabindex="0" aria-label="Use for picture 8"><span class="slot-label">What it is used for</span></div>
+          </li>
+          <li class="eq-row">
+            <div class="eq-pic"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M20 30 Q60 40 98 84 M20 44 Q62 46 98 84" fill="none" stroke="#78909c" stroke-width="6" stroke-linecap="round"/><path d="M20 30 Q60 40 98 84 M20 44 Q62 46 98 84" fill="none" stroke="#1d2433" stroke-width="1.5"/><circle cx="98" cy="84" r="6" fill="#546e7a" stroke="#1d2433" stroke-width="2"/></svg><span class="eq-num">9</span></div>
+            <div class="eq-slot" data-zone="slot" data-accept="name" data-answer="tongs" tabindex="0" aria-label="Name for picture 9"><span class="slot-label">Name</span></div>
+            <div class="eq-slot" data-zone="slot" data-accept="use" data-answer="tongs" tabindex="0" aria-label="Use for picture 9"><span class="slot-label">What it is used for</span></div>
+          </li>
+          <li class="eq-row">
+            <div class="eq-pic"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="54" y="8" width="12" height="92" rx="6" fill="#f4faff" stroke="#1d2433" stroke-width="2.5"/><circle cx="60" cy="102" r="11" fill="#e53935" stroke="#1d2433" stroke-width="2.5"/><rect x="58" y="44" width="4" height="56" fill="#e53935"/><path d="M66 20 h6 M66 34 h6 M66 48 h6 M66 62 h6 M66 76 h6" stroke="#1d2433" stroke-width="2"/></svg><span class="eq-num">10</span></div>
+            <div class="eq-slot" data-zone="slot" data-accept="name" data-answer="thermometer" tabindex="0" aria-label="Name for picture 10"><span class="slot-label">Name</span></div>
+            <div class="eq-slot" data-zone="slot" data-accept="use" data-answer="thermometer" tabindex="0" aria-label="Use for picture 10"><span class="slot-label">What it is used for</span></div>
+          </li>
+        </ol>
+        <div class="risk-actions">
+          <button type="button" class="btn" id="eq-check">Check my answers</button>
+          <button type="button" class="btn secondary" id="eq-reset">Start again</button>
+        </div>
+        <p id="eq-result" aria-live="polite"></p>
+      </div>
     </section>
+
+    <section class="box activity" id="heat-water">
+      <h2>🔥 Activity 5: Set up a Bunsen burner to heat water</h2>
+      <p>Imagine your teacher asks you to heat 100 cm³ of water and measure its temperature. Can you set up the equipment in the right order?</p>
+      <p><strong>Build it from the bottom up!</strong> Drag each piece of equipment onto the bench in the order you would use it. If you pick the wrong piece, you'll get a hint. On a tablet or phone, tap a piece and then tap the bench.</p>
+      <div class="build" id="build-heat">
+        <ul class="dd-pool build-tray" aria-label="Equipment to use">
+          <li class="dd-card build-card" tabindex="0" data-part="bunsen"><span class="build-pic"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g><rect x="29" y="99.6" width="52" height="10.4" rx="2" fill="#37474f" stroke="#1d2433" stroke-width="2"/><rect x="47.2" y="50.2" width="15.6" height="52" fill="#90a4ae" stroke="#1d2433" stroke-width="2"/><rect x="43.3" y="81.4" width="23.4" height="9.1" fill="#607d8b" stroke="#1d2433" stroke-width="2"/><path d="M81 104.8 q20 0 26 10" fill="none" stroke="#ff7043" stroke-width="5.2"/></g></svg></span><span>Bunsen burner</span></li>
+          <li class="dd-card build-card" tabindex="0" data-part="mat"><span class="build-pic"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M14 80 L40 56 H106 L80 80 Z" fill="#cfd8dc" stroke="#1d2433" stroke-width="2.5" stroke-linejoin="round"/><path d="M14 80 v8 h66 v-8 M80 88 L106 64 V56" fill="#90a4ae" stroke="#1d2433" stroke-width="2.5" stroke-linejoin="round"/></svg></span><span>Heat-proof mat</span></li>
+          <li class="dd-card build-card" tabindex="0" data-part="tripod"><span class="build-pic"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g><path d="M21.6 104 L31.2 20.8 M98.4 104 L88.8 20.8 M60 100 L60 20.8" stroke="#455a64" stroke-width="6.4"/><rect x="18.4" y="14.4" width="83.2" height="8" fill="#9e9e9e" stroke="#1d2433" stroke-width="1.5"/></g></svg></span><span>Tripod</span></li>
+          <li class="dd-card build-card" tabindex="0" data-part="cylinder"><span class="build-pic"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M30 106 h60" stroke="#1d2433" stroke-width="4" stroke-linecap="round"/><path d="M48 14 v88 h24 v-88" fill="#f4faff" stroke="#1d2433" stroke-width="2.5"/><rect x="49" y="50" width="22" height="52" fill="#9fd1ff"/><path d="M44 14 l4 -4 M48 30 h10 M48 46 h10 M48 62 h10 M48 78 h10 M48 94 h10" stroke="#1d2433" stroke-width="2"/></svg></span><span>Measuring cylinder</span></li>
+          <li class="dd-card build-card" tabindex="0" data-part="thermometer"><span class="build-pic"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="54" y="8" width="12" height="92" rx="6" fill="#f4faff" stroke="#1d2433" stroke-width="2.5"/><circle cx="60" cy="102" r="11" fill="#e53935" stroke="#1d2433" stroke-width="2.5"/><rect x="58" y="44" width="4" height="56" fill="#e53935"/><path d="M66 20 h6 M66 34 h6 M66 48 h6 M66 62 h6 M66 76 h6" stroke="#1d2433" stroke-width="2"/></svg></span><span>Thermometer</span></li>
+          <li class="dd-card build-card" tabindex="0" data-part="beaker"><span class="build-pic"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g><rect x="32" y="104" width="56" height="0" fill="#7fb2ff" opacity=".85"/><path d="M28 34 L32 38 L32 104 L88 104 L88 34" fill="#eaf4ff" fill-opacity=".35" stroke="#1d2433" stroke-width="2.5" stroke-linejoin="round"/><path d="M37 51.5 h8 M37 69 h8" stroke="#1d2433" stroke-width="1.5"/></g></svg></span><span>Beaker</span></li>
+          <li class="dd-card build-card" tabindex="0" data-part="gauze"><span class="build-pic"><svg viewBox="0 0 120 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="14" y="40" width="92" height="40" fill="none" stroke="#757575" stroke-width="3"/><path d="M24 40 v40" stroke="#9e9e9e" stroke-width="1.5"/><path d="M34 40 v40" stroke="#9e9e9e" stroke-width="1.5"/><path d="M44 40 v40" stroke="#9e9e9e" stroke-width="1.5"/><path d="M54 40 v40" stroke="#9e9e9e" stroke-width="1.5"/><path d="M64 40 v40" stroke="#9e9e9e" stroke-width="1.5"/><path d="M74 40 v40" stroke="#9e9e9e" stroke-width="1.5"/><path d="M84 40 v40" stroke="#9e9e9e" stroke-width="1.5"/><path d="M94 40 v40" stroke="#9e9e9e" stroke-width="1.5"/><path d="M104 40 v40" stroke="#9e9e9e" stroke-width="1.5"/><path d="M14 50 h92" stroke="#9e9e9e" stroke-width="1.5"/><path d="M14 60 h92" stroke="#9e9e9e" stroke-width="1.5"/><path d="M14 70 h92" stroke="#9e9e9e" stroke-width="1.5"/><circle cx="60" cy="60" r="14" fill="#e0e0e0" stroke="#757575" stroke-width="2"/></svg></span><span>Gauze</span></li>
+        </ul>
+        <div class="build-area" data-zone="bench" tabindex="0" role="group" aria-label="Lab bench: drop equipment here">
+          <svg viewBox="0 0 400 350" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="0" y="330" width="400" height="20" fill="#1d3a6b"/>
+            <g class="build-part" data-part="mat"><path d="M70 330 L100 308 H330 L300 330 Z" fill="#cfd8dc" stroke="#1d2433" stroke-width="2.5" stroke-linejoin="round"/><path d="M70 330 v10 h230 v-10 M300 340 L330 318 V308" fill="#90a4ae" stroke="#1d2433" stroke-width="2.5" stroke-linejoin="round"/></g>
+            <g class="build-part" data-part="bunsen"><g><rect x="172" y="310.8" width="56" height="11.2" rx="2" fill="#37474f" stroke="#1d2433" stroke-width="2"/><rect x="191.6" y="257.6" width="16.8" height="56" fill="#90a4ae" stroke="#1d2433" stroke-width="2"/><rect x="187.4" y="291.2" width="25.2" height="9.8" fill="#607d8b" stroke="#1d2433" stroke-width="2"/><path d="M228 316.4 q20 0 26 10" fill="none" stroke="#ff7043" stroke-width="5.6"/></g></g>
+            <g class="build-part" data-part="flame"><path d="M200 258 C188 242 196 222 200 206 C204 222 212 242 200 258 Z" fill="#4f8df7" stroke="#1d4fa0" stroke-width="1.5"/><path d="M200 256 C195 246 198 236 200 228 C202 236 205 246 200 256 Z" fill="#cfe5ff"/></g>
+            <g class="build-part" data-part="tripod"><g><path d="M142.4 322 L156.8 197.2 M257.6 322 L243.2 197.2 M200 318 L200 197.2" stroke="#455a64" stroke-width="9.6"/><rect x="137.6" y="187.6" width="124.8" height="12" fill="#9e9e9e" stroke="#1d2433" stroke-width="1.5"/></g></g>
+            <g class="build-part" data-part="gauze"><rect x="132" y="183.2" width="136" height="8" fill="#bdbdbd" stroke="#616161" stroke-width="2"/><path d="M140 183.2 v8" stroke="#616161" stroke-width="1.2"/><path d="M148 183.2 v8" stroke="#616161" stroke-width="1.2"/><path d="M156 183.2 v8" stroke="#616161" stroke-width="1.2"/><path d="M164 183.2 v8" stroke="#616161" stroke-width="1.2"/><path d="M172 183.2 v8" stroke="#616161" stroke-width="1.2"/><path d="M180 183.2 v8" stroke="#616161" stroke-width="1.2"/><path d="M188 183.2 v8" stroke="#616161" stroke-width="1.2"/><path d="M196 183.2 v8" stroke="#616161" stroke-width="1.2"/><path d="M204 183.2 v8" stroke="#616161" stroke-width="1.2"/><path d="M212 183.2 v8" stroke="#616161" stroke-width="1.2"/><path d="M220 183.2 v8" stroke="#616161" stroke-width="1.2"/><path d="M228 183.2 v8" stroke="#616161" stroke-width="1.2"/><path d="M236 183.2 v8" stroke="#616161" stroke-width="1.2"/><path d="M244 183.2 v8" stroke="#616161" stroke-width="1.2"/><path d="M252 183.2 v8" stroke="#616161" stroke-width="1.2"/><path d="M260 183.2 v8" stroke="#616161" stroke-width="1.2"/></g>
+            <g class="build-part" data-part="water"><rect x="146" y="121.19999999999999" width="108" height="62" fill="#7fb2ff" opacity=".8"/></g>
+            <g class="build-part" data-part="beaker"><g><rect x="145" y="183.2" width="110" height="0" fill="#7fb2ff" opacity=".85"/><path d="M141 65.2 L145 69.2 L145 183.2 L255 183.2 L255 65.2" fill="#eaf4ff" fill-opacity=".35" stroke="#1d2433" stroke-width="2.5" stroke-linejoin="round"/><path d="M150 94.7 h8 M150 124.2 h8" stroke="#1d2433" stroke-width="1.5"/></g></g>
+            <g class="build-part" data-part="thermometer"><g transform="rotate(14 230 120)"><rect x="224" y="28" width="12" height="150" rx="6" fill="#f4faff" stroke="#1d2433" stroke-width="2.5"/><circle cx="230" cy="176" r="9" fill="#e53935" stroke="#1d2433" stroke-width="2.5"/><rect x="228" y="110" width="4" height="64" fill="#e53935"/><path d="M236 50 h6 M236 70 h6 M236 90 h6 M236 110 h6 M236 130 h6" stroke="#1d2433" stroke-width="2"/></g></g>
+          </svg>
+          <p class="build-msg" id="build-msg" aria-live="polite">Which piece goes on the bench first?</p>
+        </div>
+        <ol class="build-steps" id="build-steps"></ol>
+        <p><button type="button" class="btn secondary" id="build-reset">Start again</button></p>
+      </div>
+    </section>
+
+
+
 
     <section class="box words">
       <h2>📖 Key words</h2>
@@ -278,40 +476,6 @@
 
     <section class="box">
       <h2>🔬 Let's learn</h2>
-      <h3>Hazards and risks</h3>
-      <p>A <strong>hazard</strong> is anything that <em>could</em> hurt you. A <strong>risk</strong> is the <em>chance</em> that it actually will.</p>
-      <p>Think about a busy road. The traffic is the hazard. If you cross at a zebra crossing, the risk is low. If you run across without looking, the risk is high. The hazard is the same, but what you <em>do</em> changes the risk.</p>
-      <p>Scientists cannot remove every hazard, but they use <strong>control measures</strong> to keep the risk low. Wearing goggles, tying back long hair and standing up during practicals are all control measures.</p>
-
-      <h3>Hazard symbols</h3>
-      <p>Bottles of chemicals have hazard symbols on them. They are red diamonds with a black picture inside. They tell you what kind of danger the chemical has.</p>
-      <table>
-        <tr><th>Symbol name</th><th>What the picture shows</th><th>What it means</th></tr>
-        <tr><td><strong>Flammable</strong></td><td>A flame</td><td>Catches fire easily. Keep away from flames and sparks.</td></tr>
-        <tr><td><strong>Corrosive</strong></td><td>Liquid dripping onto a hand and a surface, eating into them</td><td>Can burn and destroy skin, eyes and materials. Wear goggles and gloves.</td></tr>
-        <tr><td><strong>Toxic</strong></td><td>A skull and crossbones</td><td>Can cause serious harm or death if swallowed, breathed in or touched.</td></tr>
-        <tr><td><strong>Harmful or irritant</strong></td><td>An exclamation mark (!)</td><td>Can make skin sore or red, or make you feel unwell.</td></tr>
-        <tr><td><strong>Oxidising</strong></td><td>A flame above a circle</td><td>Helps other things burn more fiercely.</td></tr>
-        <tr><td><strong>Health hazard</strong></td><td>A person's outline with a star shape on the chest</td><td>Can cause long-term damage to your body, for example your lungs.</td></tr>
-        <tr><td><strong>Explosive</strong></td><td>A bomb exploding</td><td>Can explode.</td></tr>
-        <tr><td><strong>Dangerous for the environment</strong></td><td>A dead tree and a dead fish</td><td>Harmful to plants and animals. Never pour it down the sink.</td></tr>
-      </table>
-      <p class="tip">💡 <strong>Top tip:</strong> Search online for "GHS hazard symbols" with an adult to see pictures of these symbols. You will see them on bottles at home too, such as on bleach or oven cleaner.</p>
-
-      <h3>Common lab equipment</h3>
-      <table>
-        <tr><th>Equipment</th><th>What it is used for</th></tr>
-        <tr><td>Beaker</td><td>A glass container with a lip for pouring. Used to hold and mix liquids.</td></tr>
-        <tr><td>Test tube</td><td>A small glass tube for doing reactions with small amounts.</td></tr>
-        <tr><td>Conical flask</td><td>A flask with a wide bottom and narrow neck, so liquids are less likely to splash out when swirled.</td></tr>
-        <tr><td>Measuring cylinder</td><td>A tall, thin container with a scale for measuring the volume of a liquid accurately.</td></tr>
-        <tr><td>Bunsen burner</td><td>Burns gas to heat things.</td></tr>
-        <tr><td>Tripod and gauze</td><td>A three-legged stand with a wire mesh on top. Holds a beaker above a Bunsen burner.</td></tr>
-        <tr><td>Heat-proof mat</td><td>Goes under a Bunsen burner to protect the bench.</td></tr>
-        <tr><td>Tongs</td><td>For holding hot objects.</td></tr>
-        <tr><td>Thermometer</td><td>Measures temperature.</td></tr>
-      </table>
-
       <h3>The Bunsen burner</h3>
       <p>The Bunsen burner has an <strong>air hole</strong> near the bottom which you can open and close by turning a collar.</p>
       <ul>
@@ -341,8 +505,8 @@
           <ol type="a"><li>a hot tripod</li><li>wearing goggles</li><li>broken glass</li><li>tying back long hair</li></ol>
           <details class="answer"><summary>Show answer</summary><div>a) hazard, b) control measure, c) hazard, d) control measure</div></details>
         </li>
-        <li>A bottle has a skull and crossbones symbol on it. What does this mean, and how should you handle it?
-          <details class="answer"><summary>Show answer</summary><div>It is <strong>toxic</strong>. It can cause serious harm if swallowed, breathed in or touched. Wear goggles and gloves, avoid touching it, and follow your teacher's instructions exactly.</div></details>
+        <li>Is "a hot Bunsen burner flame" a hazard or a risk? Write one risk that it could cause.
+          <details class="answer"><summary>Show answer</summary><div>It is a <strong>hazard</strong> because it is something that could cause harm. A risk is, for example, the chance of your hair catching fire or the chance of burning your hand.</div></details>
         </li>
         <li>Why should you use the yellow safety flame when the Bunsen burner is not being used?
           <details class="answer"><summary>Show answer</summary><div>Because the yellow flame is easy to see. The blue flame is very hard to see, so someone could put their hand in it by accident.</div></details>
@@ -364,13 +528,13 @@
         <button type="button" data-opt="d">D. A safety rule</button>
         <p class="feedback" aria-live="polite" data-why="A hazard is anything that could cause harm."></p>
       </div>
-      <div class="quiz-q" data-answer="c">
-        <p>2. Which hazard symbol shows a flame?</p>
-        <button type="button" data-opt="a">A. Corrosive</button>
-        <button type="button" data-opt="b">B. Toxic</button>
-        <button type="button" data-opt="c">C. Flammable</button>
-        <button type="button" data-opt="d">D. Explosive</button>
-        <p class="feedback" aria-live="polite" data-why="Flammable chemicals catch fire easily."></p>
+      <div class="quiz-q" data-answer="b">
+        <p>2. Which of these is a <em>risk</em>?</p>
+        <button type="button" data-opt="a">A. A bottle of acid</button>
+        <button type="button" data-opt="b">B. The chance of acid splashing in your eyes</button>
+        <button type="button" data-opt="c">C. Broken glass</button>
+        <button type="button" data-opt="d">D. A hot tripod</button>
+        <p class="feedback" aria-live="polite" data-why="A risk is the chance that a hazard will cause harm. The others are hazards."></p>
       </div>
       <div class="quiz-q" data-answer="b">
         <p>3. Which piece of equipment is best for measuring the volume of a liquid?</p>
@@ -403,6 +567,16 @@
       <button type="button" class="btn" id="mark-complete" data-lesson="1">I've finished this lesson</button>
       <p><a href="../index.html">Back to all lessons</a></p>
     </div>
+
+    <section class="box resources" id="additional-resources">
+      <h2>📚 Additional resources</h2>
+      <p>Want to find out more, or need a bit of extra help? Have a look at these.</p>
+      <h3 id="lab-video">🎬 Video: staying safe in the science lab</h3>
+      <div class="video-wrap">
+        <iframe src="https://www.youtube-nocookie.com/embed/xDoIeU1b3zM?start=2" title="Science lab safety video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <p>If the video doesn't play here, <a href="https://www.youtube.com/watch?v=xDoIeU1b3zM&amp;t=2s" target="_blank" rel="noopener">watch it on YouTube</a>.</p>
+    </section>
   </main>
   <footer class="site-footer">Science Bridge the Gap: getting ready for Year 7 science</footer>
   <script src="../js/progress.js"></script>
