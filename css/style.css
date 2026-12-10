@@ -243,3 +243,4 @@ html { scroll-behavior: smooth; }
 .eq-pools .eq-card { font-size: .85rem; padding: .3rem .6rem; }
 .eq-row { grid-template-columns: 84px 1fr 1.6fr; }
 .eq-pic svg { width: 70px; height: 70px; }
+#lab-sim { scroll-margin-top: 1rem; }
