@@ -273,3 +273,14 @@ html { scroll-behavior: smooth; }
 .fb-nav span { font-weight: 700; color: #0f2f66; }
 .fb-nav .btn:disabled { opacity: .4; cursor: default; }
 @media (prefers-reduced-motion: reduce) { .fb-page.turn-out, .fb-page.turn-in { animation-duration: .01s; } }
+
+/* Lesson split into pages with tabs */
+.lesson-tabs { display: none; }
+.tabs-ready .lesson-tabs { display: flex; flex-wrap: wrap; gap: .35rem; margin: 1rem 0 .5rem; padding: .4rem; background: #fff; border: 2px solid #b9cdea; border-radius: 14px; scroll-margin-top: .5rem; }
+.lesson-tab { font: inherit; font-size: .9rem; font-weight: 700; border: 2px solid transparent; background: #e3eeff; color: #1d4fa0; border-radius: 10px; padding: .35rem .8rem; cursor: pointer; }
+.lesson-tab:hover { border-color: #2a6fdb; }
+.lesson-tab.seen::after { content: " ✓"; color: var(--accent); }
+.lesson-tab.active { background: #1d4fa0; color: #fff; }
+.panel-nav { display: none; }
+.tabs-ready .panel-nav { display: flex; justify-content: space-between; gap: .7rem; flex-wrap: wrap; margin: 1.2rem 0 .5rem; }
+.lesson-panel[hidden] { display: none; }
