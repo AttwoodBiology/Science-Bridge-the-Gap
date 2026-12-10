@@ -151,3 +151,5 @@ body.theme-lab th { background: #dbe9ff; }
 #risk-result { font-weight: 700; color: #0f2f66; }
 .risk-item .why[hidden] { display: none; }
 .hazard-pop.below { position: relative; width: auto; margin: .5rem; box-shadow: none; }
+/* Let the lab picture use more of the screen than the text column */
+.scene-wrap { --scene-w: min(1150px, 94vw); width: var(--scene-w); left: 50%; margin-left: calc(var(--scene-w) / -2); }
