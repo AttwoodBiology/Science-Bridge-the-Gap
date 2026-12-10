@@ -6,7 +6,7 @@
   <title>Lesson 1: Staying safe in the lab | Science Bridge the Gap</title>
   <link rel="stylesheet" href="../css/style.css">
 </head>
-<body>
+<body class="theme-lab">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="inner">
@@ -30,6 +30,316 @@
     <p class="lesson-number">Lesson 1</p>
     <h1>Staying safe in the lab</h1>
     <p class="intro">In secondary school you will do science in a real laboratory (lab for short). Labs are exciting places, but they have hazards. This lesson shows you how scientists stay safe.</p>
+
+      <div class="hero" aria-hidden="true">
+        <svg viewBox="0 0 900 120" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <!-- microscope -->
+            <g transform="translate(40 15)">
+              <path d="M10 85 h50 M35 85 v-12 M20 73 h30"/>
+              <path d="M28 10 l14 -4 l18 50 l-14 4 z" fill="#7fb2ff"/>
+              <path d="M44 58 l2 8 M18 60 h28" />
+              <path d="M58 40 c14 6 14 30 -4 33"/>
+            </g>
+            <!-- conical flask with bubbles -->
+            <g transform="translate(150 12)">
+              <path d="M22 6 h20 M26 6 v28 l-22 46 a5 5 0 0 0 5 7 h46 a5 5 0 0 0 5 -7 l-22 -46 v-28"/>
+              <path d="M12 64 h40 l8 16 a5 5 0 0 1 -5 6 h-46 a5 5 0 0 1 -5 -6 z" fill="#4f9cf9" stroke="none"/>
+              <circle cx="28" cy="52" r="3"/><circle cx="36" cy="42" r="2"/><circle cx="32" cy="30" r="2"/>
+            </g>
+            <!-- atom -->
+            <g transform="translate(290 60)">
+              <ellipse rx="42" ry="15"/><ellipse rx="42" ry="15" transform="rotate(60)"/><ellipse rx="42" ry="15" transform="rotate(-60)"/>
+              <circle r="7" fill="#ffe082" stroke="none"/>
+            </g>
+            <!-- hazard diamonds -->
+            <g transform="translate(400 60)">
+              <rect x="-24" y="-24" width="48" height="48" transform="rotate(45)" fill="#fff" stroke="#e53935" stroke-width="5"/>
+              <path d="M0 18 C-13 12 -10 -3 0 -16 C3 -6 13 -3 8 10 C8 2 3 2 0 18 Z" fill="#1d2433" stroke="none"/>
+            </g>
+            <g transform="translate(490 60)">
+              <rect x="-24" y="-24" width="48" height="48" transform="rotate(45)" fill="#fff" stroke="#e53935" stroke-width="5"/>
+              <text y="15" font-family="Arial, sans-serif" font-size="40" font-weight="700" text-anchor="middle" fill="#1d2433" stroke="none">!</text>
+            </g>
+            <!-- plant cell -->
+            <g transform="translate(560 22)">
+              <rect width="90" height="76" rx="8" fill="#bfe3c0" stroke="#fff" stroke-width="5"/>
+              <rect x="30" y="16" width="44" height="44" rx="8" fill="#cfe5ff" stroke="none"/>
+              <circle cx="16" cy="18" r="9" fill="#8e5ad6" stroke="none"/>
+              <ellipse cx="16" cy="58" rx="7" ry="4" fill="#2e7d32" stroke="none"/><ellipse cx="80" cy="12" rx="4" ry="7" fill="#2e7d32" stroke="none"/>
+            </g>
+            <!-- element tiles -->
+            <g transform="translate(680 25)" font-family="Arial, sans-serif" font-weight="700">
+              <rect width="56" height="66" rx="6" fill="#fff" stroke="none"/>
+              <text x="6" y="16" font-size="11" fill="#1d4fa0" stroke="none">6</text>
+              <text x="28" y="46" font-size="28" text-anchor="middle" fill="#0f2f66" stroke="none">C</text>
+              <text x="28" y="60" font-size="9" text-anchor="middle" fill="#1d4fa0" stroke="none">Carbon</text>
+              <rect x="64" y="0" width="56" height="66" rx="6" fill="#fff" stroke="none"/>
+              <text x="70" y="16" font-size="11" fill="#1d4fa0" stroke="none">8</text>
+              <text x="92" y="46" font-size="28" text-anchor="middle" fill="#0f2f66" stroke="none">O</text>
+              <text x="92" y="60" font-size="9" text-anchor="middle" fill="#1d4fa0" stroke="none">Oxygen</text>
+            </g>
+            <!-- test tubes -->
+            <g transform="translate(820 18)">
+              <path d="M0 50 h64 M0 50 v40 M64 50 v40"/>
+              <path d="M12 10 v62 a7 7 0 0 0 14 0 v-62"/><path d="M12 50 h14" stroke="none"/>
+              <path d="M13 52 h12 v20 a6 6 0 0 1 -12 0 z" fill="#ffe082" stroke="none"/>
+              <path d="M38 18 v54 a7 7 0 0 0 14 0 v-54"/>
+              <path d="M39 44 h12 v28 a6 6 0 0 1 -12 0 z" fill="#7fe0a0" stroke="none"/>
+            </g>
+          </g>
+        </svg>
+      </div>
+
+    <section class="box activity" id="spot-the-hazards">
+      <h2>🔍 Activity 1: Spot the hazards</h2>
+      <p>Welcome to the lab! But wait... this lab is <strong>not</strong> safe. Look carefully at the picture and <strong>click on everything that is unsafe</strong>. Each time you find one, a red ring will appear and a box will tell you what the problem is.</p>
+      <p>There are <strong>10 hazards</strong> to find. Good luck, safety detective!</p>
+      <div class="scene-wrap">
+<svg id="lab-scene" viewBox="0 0 900 560" role="group" aria-label="A busy school science lab. Some things in the picture are unsafe. Click or tap them to find them." xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dbe9ff"/><stop offset="1" stop-color="#c3d9fb"/></linearGradient>
+    <linearGradient id="blueflame" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#1d4fa0"/><stop offset="1" stop-color="#7fb2ff"/></linearGradient>
+    <pattern id="tiles" width="60" height="40" patternUnits="userSpaceOnUse"><rect width="60" height="40" fill="#9fb6d6"/><path d="M0 0 H60 M0 0 V40" stroke="#8aa3c6" stroke-width="2"/></pattern>
+  </defs>
+
+  <!-- Room -->
+  <rect width="900" height="400" fill="url(#wall)"/>
+  <rect y="400" width="900" height="160" fill="url(#tiles)"/>
+
+  <!-- Window -->
+  <g>
+    <rect x="40" y="40" width="150" height="110" rx="4" fill="#eaf6ff" stroke="#1d4fa0" stroke-width="5"/>
+    <path d="M115 40 V150 M40 95 H190" stroke="#1d4fa0" stroke-width="4"/>
+    <circle cx="160" cy="70" r="12" fill="#ffe082"/>
+  </g>
+
+  <!-- Periodic table poster -->
+  <g>
+    <rect x="230" y="30" width="200" height="120" rx="4" fill="#fff" stroke="#1d4fa0" stroke-width="3"/>
+    <text x="330" y="50" font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#1d4fa0">Periodic Table</text>
+    <g fill="#9cc6ff" stroke="#fff" stroke-width="1">
+      <rect x="245" y="60" width="12" height="12"/><rect x="403" y="60" width="12" height="12"/>
+      <rect x="245" y="72" width="12" height="12"/><rect x="257" y="72" width="12" height="12"/>
+      <rect x="343" y="72" width="12" height="12"/><rect x="355" y="72" width="12" height="12"/><rect x="367" y="72" width="12" height="12"/><rect x="379" y="72" width="12" height="12"/><rect x="391" y="72" width="12" height="12"/><rect x="403" y="72" width="12" height="12"/>
+      <rect x="245" y="84" width="12" height="12"/><rect x="257" y="84" width="12" height="12"/>
+      <rect x="343" y="84" width="12" height="12"/><rect x="355" y="84" width="12" height="12"/><rect x="367" y="84" width="12" height="12"/><rect x="379" y="84" width="12" height="12"/><rect x="391" y="84" width="12" height="12"/><rect x="403" y="84" width="12" height="12"/>
+    </g>
+    <g fill="#5b8fc7" stroke="#fff" stroke-width="1">
+      <rect x="245" y="96" width="12" height="12"/><rect x="257" y="96" width="12" height="12"/><rect x="269" y="96" width="12" height="12"/><rect x="281" y="96" width="12" height="12"/><rect x="293" y="96" width="12" height="12"/><rect x="305" y="96" width="12" height="12"/><rect x="317" y="96" width="12" height="12"/><rect x="329" y="96" width="12" height="12"/><rect x="341" y="96" width="12" height="12"/><rect x="353" y="96" width="12" height="12"/><rect x="365" y="96" width="12" height="12"/><rect x="377" y="96" width="12" height="12"/><rect x="389" y="96" width="12" height="12"/><rect x="401" y="96" width="14" height="12"/>
+      <rect x="245" y="108" width="12" height="12"/><rect x="257" y="108" width="12" height="12"/><rect x="269" y="108" width="12" height="12"/><rect x="281" y="108" width="12" height="12"/><rect x="293" y="108" width="12" height="12"/><rect x="305" y="108" width="12" height="12"/><rect x="317" y="108" width="12" height="12"/><rect x="329" y="108" width="12" height="12"/><rect x="341" y="108" width="12" height="12"/><rect x="353" y="108" width="12" height="12"/><rect x="365" y="108" width="12" height="12"/><rect x="377" y="108" width="12" height="12"/><rect x="389" y="108" width="12" height="12"/><rect x="401" y="108" width="14" height="12"/>
+    </g>
+    <g font-family="Arial, sans-serif" font-size="8" font-weight="700" fill="#1d2433"><text x="248" y="69">H</text><text x="404" y="69">He</text></g>
+  </g>
+
+  <!-- Clock -->
+  <g><circle cx="490" cy="80" r="32" fill="#fff" stroke="#1d4fa0" stroke-width="5"/><path d="M490 80 V58 M490 80 L506 88" stroke="#1d2433" stroke-width="3" stroke-linecap="round"/></g>
+
+  <!-- Safety poster -->
+  <g>
+    <rect x="560" y="30" width="130" height="120" rx="4" fill="#fff" stroke="#1d4fa0" stroke-width="3"/>
+    <text x="625" y="52" font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#1d4fa0">LAB RULES</text>
+    <rect x="590" y="66" width="24" height="24" transform="rotate(45 602 78)" fill="#fff" stroke="#d32f2f" stroke-width="3"/>
+    <text x="602" y="85" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">!</text>
+    <rect x="636" y="66" width="24" height="24" transform="rotate(45 648 78)" fill="#fff" stroke="#d32f2f" stroke-width="3"/>
+    <path d="M648 88 c-6 -2 -5 -9 0 -14 c1 4 6 5 3 11 c0 -3 -2 -3 -3 3z" fill="#1d2433"/>
+    <path d="M580 112 h90 M580 124 h70 M580 136 h80" stroke="#9cb3d6" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Shelf with bottles -->
+  <g>
+    <rect x="720" y="120" width="160" height="8" fill="#1d4fa0"/>
+    <rect x="735" y="80" width="22" height="40" rx="3" fill="#7fb2ff"/><rect x="740" y="72" width="12" height="10" fill="#1d4fa0"/>
+    <rect x="770" y="90" width="26" height="30" rx="3" fill="#b3d4ff"/><rect x="777" y="82" width="12" height="10" fill="#1d4fa0"/>
+    <rect x="808" y="76" width="20" height="44" rx="3" fill="#5b8fc7"/><rect x="812" y="68" width="12" height="10" fill="#1d4fa0"/>
+    <rect x="840" y="88" width="26" height="32" rx="3" fill="#9cc6ff"/><rect x="847" y="80" width="12" height="10" fill="#1d4fa0"/>
+  </g>
+
+  <!-- ============ PEOPLE (behind bench) ============ -->
+  <!-- Student A: long loose hair near flame -->
+  <g id="student-a">
+    <rect x="292" y="200" width="76" height="100" rx="22" fill="#fff" stroke="#5b8fc7" stroke-width="3"/>
+    <path d="M330 200 v90" stroke="#5b8fc7" stroke-width="2"/>
+    <circle cx="330" cy="168" r="28" fill="#f1c7a3"/>
+    <rect x="310" y="160" width="40" height="13" rx="6" fill="#bfe3ff" stroke="#1d4fa0" stroke-width="2"/>
+    <path d="M318 182 q12 8 24 0" stroke="#7a4a2a" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- Student B: eating, goggles on head -->
+  <g id="student-b">
+    <rect x="482" y="200" width="76" height="100" rx="22" fill="#fff" stroke="#5b8fc7" stroke-width="3"/>
+    <path d="M520 200 v90" stroke="#5b8fc7" stroke-width="2"/>
+    <circle cx="520" cy="168" r="28" fill="#8d5a3b"/>
+    <path d="M492 158 q28 -34 56 0 q-6 -16 -28 -18 q-22 2 -28 18z" fill="#1d2433"/>
+    <circle cx="510" cy="166" r="3" fill="#1d2433"/><circle cx="530" cy="166" r="3" fill="#1d2433"/>
+  </g>
+  <!-- Student C: tasting from a test tube -->
+  <g id="student-c">
+    <rect x="752" y="200" width="76" height="100" rx="22" fill="#fff" stroke="#5b8fc7" stroke-width="3"/>
+    <path d="M790 200 v90" stroke="#5b8fc7" stroke-width="2"/>
+    <circle cx="790" cy="168" r="28" fill="#e8b48f"/>
+    <path d="M762 160 q28 -36 56 0 q-4 -10 -28 -14 q-24 4 -28 14z" fill="#b5651d"/>
+    <rect x="770" y="158" width="40" height="13" rx="6" fill="#bfe3ff" stroke="#1d4fa0" stroke-width="2"/>
+  </g>
+
+  <!-- ============ BENCH ============ -->
+  <rect x="30" y="290" width="840" height="18" rx="3" fill="#1d3a6b"/>
+  <rect x="44" y="308" width="812" height="92" fill="#2f5fa8"/>
+  <g stroke="#1d3a6b" stroke-width="3" fill="none">
+    <rect x="60" y="318" width="120" height="72" rx="4"/><rect x="200" y="318" width="120" height="72" rx="4"/>
+    <rect x="340" y="318" width="120" height="72" rx="4"/><rect x="480" y="318" width="120" height="72" rx="4"/>
+    <rect x="620" y="318" width="120" height="72" rx="4"/><rect x="760" y="318" width="80" height="72" rx="4"/>
+  </g>
+  <g fill="#9cc6ff"><circle cx="170" cy="354" r="4"/><circle cx="310" cy="354" r="4"/><circle cx="450" cy="354" r="4"/><circle cx="590" cy="354" r="4"/><circle cx="730" cy="354" r="4"/><circle cx="830" cy="354" r="4"/></g>
+  <!-- socket on bench front -->
+  <rect x="418" y="322" width="30" height="24" rx="3" fill="#fff" stroke="#1d3a6b" stroke-width="2"/>
+
+  <!-- Safe items on the bench (not hazards) -->
+  <g>
+    <rect x="455" y="262" width="22" height="28" rx="2" fill="#cfe5ff" stroke="#1d4fa0" stroke-width="2"/>
+    <rect x="455" y="275" width="22" height="15" fill="#7fb2ff"/>
+    <path d="M560 290 v-26 M572 290 v-26 M584 290 v-26" stroke="#1d4fa0" stroke-width="2"/>
+    <rect x="552" y="270" width="40" height="8" fill="#1d4fa0"/>
+  </g>
+
+  <!-- ============ HAZARDS ============ -->
+  <g class="hazard" id="hz-bunsen" tabindex="0" role="button" aria-label="Bunsen burner and papers"
+     data-title="Bunsen burner left alone"
+     data-desc="This Bunsen burner is on the hot blue heating flame and nobody is watching it. There is paper right next to it, which could catch fire. If you are not using a Bunsen burner, switch it to the yellow safety flame or turn it off. Keep paper and books away from flames.">
+    <rect class="hit" x="70" y="200" width="130" height="92"/>
+    <rect x="95" y="282" width="44" height="8" rx="2" fill="#1d2433"/>
+    <rect x="110" y="240" width="14" height="44" fill="#6b7a90"/>
+    <rect x="106" y="266" width="22" height="7" fill="#405066"/>
+    <path d="M117 240 C104 226 110 212 117 200 C124 212 130 226 117 240 Z" fill="url(#blueflame)"/>
+    <path d="M117 238 C112 230 114 222 117 216 C120 222 122 230 117 238 Z" fill="#cfe5ff"/>
+    <g transform="rotate(-8 170 282)"><rect x="140" y="272" width="56" height="16" fill="#fff" stroke="#5b8fc7"/><path d="M146 278 h40 M146 283 h30" stroke="#9cb3d6" stroke-width="2"/></g>
+  </g>
+
+  <g class="hazard" id="hz-hair" tabindex="0" role="button" aria-label="Student with long loose hair"
+     data-title="Long hair not tied back"
+     data-desc="This student's long hair is loose and hanging right next to a lit Bunsen burner. Hair can catch fire very quickly. Always tie long hair back before practical work.">
+    <rect class="hit" x="290" y="138" width="120" height="152"/>
+    <path d="M302 160 C300 130 360 126 360 160 C372 180 380 210 388 236 C376 236 368 222 362 200 C358 190 354 178 352 170 C344 150 316 150 308 170 C304 190 298 210 296 226 C290 210 296 180 302 160 Z" fill="#e0a526"/>
+    <rect x="374" y="282" width="34" height="8" rx="2" fill="#1d2433"/>
+    <rect x="385" y="252" width="12" height="32" fill="#6b7a90"/>
+    <path d="M391 252 C381 240 386 228 391 218 C396 228 401 240 391 252 Z" fill="url(#blueflame)"/>
+  </g>
+
+  <g class="hazard" id="hz-goggles" tabindex="0" role="button" aria-label="Goggles worn on the head"
+     data-title="Goggles on the head, not the eyes"
+     data-desc="Goggles only protect you if they are over your eyes! Pushed up on your head they do nothing. Keep goggles over your eyes until all the equipment has been cleared away.">
+    <rect class="hit" x="488" y="128" width="64" height="30"/>
+    <rect x="496" y="136" width="48" height="15" rx="7" fill="#bfe3ff" stroke="#1d4fa0" stroke-width="2.5"/>
+    <path d="M520 136 v15" stroke="#1d4fa0" stroke-width="2"/>
+  </g>
+
+  <g class="hazard" id="hz-food" tabindex="0" role="button" aria-label="Student eating a sandwich"
+     data-title="Eating in the lab"
+     data-desc="Never eat or drink in a science lab. Chemicals can get onto your food or hands and then into your mouth. Keep food and drinks in your bag, outside the lab.">
+    <rect class="hit" x="508" y="168" width="72" height="62"/>
+    <path d="M556 226 L546 190" stroke="#fff" stroke-width="16" stroke-linecap="round"/>
+    <path d="M556 226 L546 190" stroke="#5b8fc7" stroke-width="2" fill="none"/>
+    <circle cx="545" cy="188" r="8" fill="#8d5a3b"/>
+    <path d="M524 184 l20 -12 l8 14 l-20 10 z" fill="#f4d58d" stroke="#b5862b" stroke-width="2"/>
+    <path d="M527 188 l19 -11" stroke="#6ab04c" stroke-width="3"/>
+    <ellipse cx="520" cy="184" rx="6" ry="3" fill="#5a2d1a"/>
+  </g>
+
+  <g class="hazard" id="hz-glass" tabindex="0" role="button" aria-label="Broken glass on the bench"
+     data-title="Broken glass"
+     data-desc="This beaker is broken and the sharp pieces have been left on the bench. Someone could cut their hand. Never pick up broken glass yourself. Tell your teacher straight away and they will clear it up safely.">
+    <rect class="hit" x="600" y="256" width="70" height="36"/>
+    <path d="M608 290 l6 -22 l10 10 l4 -16 l8 28 z" fill="#d6ecff" stroke="#5b8fc7" stroke-width="2"/>
+    <path d="M640 290 l12 -14 l4 14 z" fill="#d6ecff" stroke="#5b8fc7" stroke-width="2"/>
+    <path d="M656 290 l6 -6 l5 6 z" fill="#d6ecff" stroke="#5b8fc7" stroke-width="2"/>
+  </g>
+
+  <g class="hazard" id="hz-bottle" tabindex="0" role="button" aria-label="Open bottle of corrosive chemical tipped over"
+     data-title="Corrosive chemical left open"
+     data-desc="This bottle has the corrosive hazard symbol, but the lid has been left off and it has tipped over at the edge of the bench. Corrosive chemicals can burn skin and eyes. Always put lids back on, keep bottles away from the edge, and wear goggles.">
+    <rect class="hit" x="676" y="248" width="96" height="58"/>
+    <g transform="rotate(80 720 282)">
+      <rect x="700" y="252" width="40" height="56" rx="6" fill="#8e5ad6"/>
+      <rect x="711" y="240" width="18" height="14" fill="#8e5ad6"/>
+      <rect x="708" y="268" width="24" height="24" transform="rotate(45 720 280)" fill="#fff" stroke="#d32f2f" stroke-width="3"/>
+      <path d="M714 276 v6 M720 274 v8 M726 276 v6" stroke="#1d2433" stroke-width="2"/>
+    </g>
+    <path d="M764 296 q6 4 4 12" stroke="#b18ce8" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <g class="hazard" id="hz-taste" tabindex="0" role="button" aria-label="Student tasting from a test tube"
+     data-title="Tasting a chemical"
+     data-desc="This student is putting a test tube to their mouth. Never taste anything in the lab, even if it looks like water. Many chemicals are harmful or toxic if swallowed.">
+    <rect class="hit" x="770" y="170" width="70" height="80"/>
+    <path d="M818 236 L808 194" stroke="#fff" stroke-width="16" stroke-linecap="round"/>
+    <path d="M818 236 L808 194" stroke="#5b8fc7" stroke-width="2" fill="none"/>
+    <circle cx="806" cy="194" r="8" fill="#e8b48f"/>
+    <g transform="rotate(-55 798 186)"><rect x="792" y="160" width="12" height="40" rx="6" fill="#e6f2ff" stroke="#1d4fa0" stroke-width="2"/><rect x="793" y="182" width="10" height="16" rx="5" fill="#6fdc8c"/></g>
+    <ellipse cx="790" cy="184" rx="6" ry="4" fill="#5a2d1a"/>
+  </g>
+
+  <g class="hazard" id="hz-spill" tabindex="0" role="button" aria-label="Spill on the floor"
+     data-title="Spill on the floor"
+     data-desc="The chemical has dripped onto the floor and nobody has cleaned it up. Someone could slip, or the chemical could damage shoes and skin. Tell your teacher about every spill, however small.">
+    <rect class="hit" x="680" y="420" width="150" height="56"/>
+    <path d="M700 448 C690 430 730 424 760 432 C800 426 828 440 812 456 C798 470 740 472 716 464 C700 462 706 454 700 448 Z" fill="#b18ce8" opacity="0.85"/>
+    <path d="M770 404 v20" stroke="#b18ce8" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <g class="hazard" id="hz-bag" tabindex="0" role="button" aria-label="School bag on the floor in the walkway"
+     data-title="Bag in the walkway"
+     data-desc="This school bag has been left in the middle of the floor. Someone carrying hot or dangerous equipment could trip over it. Put bags under the bench or where your teacher tells you.">
+    <rect class="hit" x="180" y="420" width="110" height="100"/>
+    <path d="M214 440 q20 -26 40 0" stroke="#d35400" stroke-width="7" fill="none"/>
+    <rect x="196" y="438" width="76" height="70" rx="14" fill="#e67e22"/>
+    <rect x="212" y="468" width="44" height="28" rx="6" fill="#d35400"/>
+  </g>
+
+  <g class="hazard" id="hz-cable" tabindex="0" role="button" aria-label="Electrical cable trailing across the floor"
+     data-title="Trailing electrical cable"
+     data-desc="An electric cable is plugged into the bench and stretched across the floor. People could trip over it, and it is heading towards the spill. Water and electricity are a dangerous mix. Keep cables tidy and away from liquids.">
+    <rect class="hit" x="415" y="320" width="245" height="165"/>
+    <rect x="424" y="327" width="18" height="14" rx="2" fill="#1d2433"/>
+    <path d="M433 341 C430 400 470 420 520 440 C570 460 600 470 640 470" stroke="#1d2433" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <rect x="636" y="462" width="18" height="16" rx="2" fill="#40505f"/>
+  </g>
+</svg>
+
+        <div class="hazard-pop" id="hazard-pop" role="dialog" aria-live="polite" hidden>
+          <p class="pop-title"></p>
+          <p class="pop-text"></p>
+          <button type="button" aria-label="Close">×</button>
+        </div>
+      </div>
+      <p id="hazard-count" aria-live="polite"></p>
+      <details class="answer"><summary>Hazards you have found so far</summary><div><ol id="hazard-found"></ol></div></details>
+      <p><button type="button" class="btn secondary" id="hazard-reveal">I'm stuck: show me all the hazards</button></p>
+    </section>
+
+    <section class="box activity" id="risky-or-not">
+      <h2>🤔 Activity 2: Risky or not?</h2>
+      <p>Some of these things are <strong>risky</strong> in a lab and some are <strong>safe</strong>. Click on all the ones you think are <strong>risky</strong>. Click again if you change your mind. When you are ready, press <strong>Check my answers</strong>.</p>
+      <ul class="risk-grid" id="risk-sorter">
+          <li><button type="button" class="risk-item" data-risky="yes" data-why="You could trip, bump into someone or knock over equipment. Always walk.">Running across the lab<span class="why" hidden></span></button></li>
+          <li><button type="button" class="risk-item" data-risky="no" data-why="This is a control measure that protects your eyes.">Wearing goggles over your eyes<span class="why" hidden></span></button></li>
+          <li><button type="button" class="risk-item" data-risky="yes" data-why="The blue flame is very hot and hard to see. Use the yellow safety flame or turn it off.">Leaving a Bunsen burner on the blue flame with nobody watching<span class="why" hidden></span></button></li>
+          <li><button type="button" class="risk-item" data-risky="no" data-why="This stops hair catching fire or getting into chemicals.">Tying long hair back<span class="why" hidden></span></button></li>
+          <li><button type="button" class="risk-item" data-risky="yes" data-why="Someone carrying equipment could trip over it.">Putting your bag in the walkway<span class="why" hidden></span></button></li>
+          <li><button type="button" class="risk-item" data-risky="yes" data-why="Hot liquid can spit out of the test tube. Always point it away from people.">Heating a test tube with the open end pointing at a friend<span class="why" hidden></span></button></li>
+          <li><button type="button" class="risk-item" data-risky="no" data-why="Standing means you can move out of the way quickly if something spills.">Standing up during practical work<span class="why" hidden></span></button></li>
+          <li><button type="button" class="risk-item" data-risky="yes" data-why="Lab glassware may have had chemicals in it. Never eat or drink in the lab.">Drinking water from a beaker<span class="why" hidden></span></button></li>
+          <li><button type="button" class="risk-item" data-risky="no" data-why="This is exactly the right thing to do. Your teacher will clear it up safely.">Telling your teacher about a broken beaker<span class="why" hidden></span></button></li>
+          <li><button type="button" class="risk-item" data-risky="yes" data-why="The chemical could soak through to your skin. Tell your teacher instead.">Wiping up a chemical spill with your sleeve<span class="why" hidden></span></button></li>
+          <li><button type="button" class="risk-item" data-risky="no" data-why="This stops spills and stops harmful vapours escaping.">Putting the lid back on a bottle of chemical<span class="why" hidden></span></button></li>
+          <li><button type="button" class="risk-item" data-risky="yes" data-why="Breathing in fumes can harm you. Your teacher will show you how to waft safely if you need to smell something.">Sniffing a chemical by putting your nose right over the bottle<span class="why" hidden></span></button></li>
+          <li><button type="button" class="risk-item" data-risky="no" data-why="This removes any chemicals left on your skin.">Washing your hands after a practical<span class="why" hidden></span></button></li>
+          <li><button type="button" class="risk-item" data-risky="no" data-why="This keeps the walkway clear so no one trips.">Tucking your stool under the bench<span class="why" hidden></span></button></li>
+      </ul>
+      <div class="risk-actions">
+        <button type="button" class="btn" id="risk-check">Check my answers</button>
+        <button type="button" class="btn secondary" id="risk-reset">Start again</button>
+      </div>
+      <p id="risk-result" aria-live="polite"></p>
+    </section>
 
     <section class="box objectives">
       <h2>🎯 What you will learn</h2>
@@ -185,5 +495,6 @@
   <footer class="site-footer">Science Bridge the Gap: getting ready for Year 7 science</footer>
   <script src="../js/progress.js"></script>
   <script src="../js/quiz.js"></script>
+  <script src="../js/lab-activities.js"></script>
 </body>
 </html>
