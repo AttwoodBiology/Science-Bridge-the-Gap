@@ -117,8 +117,6 @@ body.theme-lab .box.think { border-left-color: #7fb2ff; }
 body.theme-lab .box.activity { border-left-color: #0f2f66; background: #fff; }
 body.theme-lab .tip { background: #e3eeff; }
 body.theme-lab th { background: #dbe9ff; }
-.hero { background: linear-gradient(135deg, #0f2f66, #2a6fdb); border-radius: var(--radius); padding: .6rem; margin: .5rem 0 1rem; }
-.hero svg { display: block; width: 100%; height: auto; }
 
 /* Spot the hazards */
 .scene-wrap { position: relative; margin: 1rem 0; border-radius: 12px; overflow: hidden; border: 3px solid #1d4fa0; background: #dbe9ff; }
