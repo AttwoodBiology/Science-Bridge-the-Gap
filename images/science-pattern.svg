@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="260" viewBox="0 0 260 260">
+  <g fill="none" stroke="#2a6fdb" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.13">
+    <!-- conical flask -->
+    <path d="M30 20 h16 M34 20 v20 l-16 30 a4 4 0 0 0 4 6 h32 a4 4 0 0 0 4 -6 l-16 -30 v-20"/>
+    <path d="M24 60 h38"/>
+    <!-- atom -->
+    <g transform="translate(180 45)">
+      <ellipse rx="30" ry="11"/><ellipse rx="30" ry="11" transform="rotate(60)"/><ellipse rx="30" ry="11" transform="rotate(-60)"/>
+      <circle r="4" fill="#2a6fdb"/>
+    </g>
+    <!-- plant cell -->
+    <g transform="translate(40 120)">
+      <rect width="64" height="54" rx="6"/>
+      <rect x="22" y="12" width="32" height="30" rx="6"/>
+      <circle cx="12" cy="14" r="6" fill="#2a6fdb"/>
+      <ellipse cx="12" cy="42" rx="5" ry="3" fill="#2a6fdb"/><ellipse cx="56" cy="8" rx="3" ry="2" fill="#2a6fdb"/>
+    </g>
+    <!-- hazard diamond -->
+    <g transform="translate(190 150)">
+      <rect x="-20" y="-20" width="40" height="40" transform="rotate(45)"/>
+      <path d="M0 14 C-10 10 -8 -2 0 -12 C2 -4 10 -2 6 8 C6 2 2 2 0 14 Z"/>
+    </g>
+    <!-- element tile -->
+    <g transform="translate(25 210)">
+      <rect width="40" height="40" rx="4"/>
+      <text x="20" y="30" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#2a6fdb" stroke="none">O</text>
+      <text x="5" y="11" font-family="Arial, sans-serif" font-size="8" fill="#2a6fdb" stroke="none">8</text>
+    </g>
+    <!-- test tube -->
+    <path d="M130 200 v40 a8 8 0 0 0 16 0 v-40 M126 200 h24 M130 225 h16"/>
+    <!-- DNA-ish / magnet: bar magnet -->
+    <g transform="translate(215 225) rotate(-20)"><rect x="-22" y="-7" width="44" height="14" rx="2"/><path d="M0 -7 v14"/></g>
+    <!-- beaker -->
+    <path d="M110 30 v40 a4 4 0 0 0 4 4 h28 a4 4 0 0 0 4 -4 v-40 M106 30 h6 M114 45 h8 M114 55 h8"/>
+    <!-- element tile 2 -->
+    <g transform="translate(130 110)">
+      <rect width="40" height="40" rx="4"/>
+      <text x="20" y="30" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#2a6fdb" stroke="none">Fe</text>
+      <text x="5" y="11" font-family="Arial, sans-serif" font-size="8" fill="#2a6fdb" stroke="none">26</text>
+    </g>
+  </g>
+</svg>

@@ -103,3 +103,51 @@ ol.tasks > li { margin-bottom: 1rem; }
 .feedback.wrong { color: #b52b27; font-weight: 700; }
 #quiz-score { font-weight: 700; }
 .lesson-grid .topic { display: block; color: var(--muted); font-size: .95rem; }
+
+/* ---------- Lesson 1: blue lab theme ---------- */
+body.theme-lab {
+  background: #e6f0ff url(../images/science-pattern.svg) repeat;
+}
+body.theme-lab .site-header { background: linear-gradient(90deg, #0f2f66, #1d4fa0 55%, #2a6fdb); }
+body.theme-lab h1, body.theme-lab h2, body.theme-lab h3 { color: #0f2f66; }
+body.theme-lab .box { border-left-color: #2a6fdb; box-shadow: 0 2px 10px rgba(15, 47, 102, .08); }
+body.theme-lab .box.words { border-left-color: #0f2f66; }
+body.theme-lab .box.task { border-left-color: #4f9cf9; }
+body.theme-lab .box.think { border-left-color: #7fb2ff; }
+body.theme-lab .box.activity { border-left-color: #0f2f66; background: #fff; }
+body.theme-lab .tip { background: #e3eeff; }
+body.theme-lab th { background: #dbe9ff; }
+.hero { background: linear-gradient(135deg, #0f2f66, #2a6fdb); border-radius: var(--radius); padding: .6rem; margin: .5rem 0 1rem; }
+.hero svg { display: block; width: 100%; height: auto; }
+
+/* Spot the hazards */
+.scene-wrap { position: relative; margin: 1rem 0; border-radius: 12px; overflow: hidden; border: 3px solid #1d4fa0; background: #dbe9ff; }
+.scene-wrap svg { display: block; width: 100%; height: auto; }
+.scene-wrap .hit { fill: transparent; }
+.scene-wrap .hazard { cursor: pointer; outline: none; }
+.scene-wrap .hazard:focus-visible .hit { stroke: #f2a900; stroke-width: 4; stroke-dasharray: 8 5; }
+.scene-wrap .ring { fill: none; stroke: #d50000; stroke-width: 7; pointer-events: none; animation: ring-pop .35s ease-out; transform-box: fill-box; transform-origin: center; }
+@keyframes ring-pop { from { transform: scale(1.4); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+.hazard-pop { position: absolute; width: min(300px, 90%); background: #fff; border: 3px solid #e53935; border-radius: 12px; padding: .7rem .9rem; box-shadow: 0 8px 24px rgba(0,0,0,.25); font-size: .9rem; z-index: 5; }
+.hazard-pop .pop-title { font-weight: 700; color: #b71c1c; margin: 0 1.6rem .3rem 0; }
+.hazard-pop .pop-text { margin: 0; }
+.hazard-pop button { position: absolute; top: .3rem; right: .4rem; border: 0; background: none; font-size: 1.3rem; cursor: pointer; line-height: 1; color: #1d2433; }
+#hazard-count { font-weight: 700; color: #0f2f66; }
+#hazard-found li { margin-bottom: .4rem; }
+.btn.secondary { background: #fff; color: #1d4fa0; border: 2px solid #1d4fa0; }
+.btn.secondary:hover { background: #e3eeff; }
+
+/* Risky or not? */
+.risk-grid { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: .7rem; }
+.risk-item { display: block; width: 100%; height: 100%; text-align: left; font: inherit; background: #fff; border: 2px solid #b9cdea; border-radius: 12px; padding: .7rem .9rem; cursor: pointer; color: var(--ink); }
+.risk-item:hover { border-color: #2a6fdb; }
+.risk-item[aria-pressed="true"] { border-color: #e53935; background: #fff1f0; }
+.risk-item[aria-pressed="true"]::before { content: "⚠️ "; }
+.risk-item.ok { border-color: var(--accent); background: #e8f8f0; }
+.risk-item.missed { border-color: #f2a900; background: #fff8e1; }
+.risk-item.wrong { border-color: #d9534f; background: #fdecec; }
+.risk-item .why { display: block; font-size: .85rem; margin-top: .4rem; color: #333; }
+.risk-actions { display: flex; gap: .7rem; flex-wrap: wrap; margin: 1rem 0 .5rem; }
+#risk-result { font-weight: 700; color: #0f2f66; }
+.risk-item .why[hidden] { display: none; }
+.hazard-pop.below { position: relative; width: auto; margin: .5rem; box-shadow: none; }
