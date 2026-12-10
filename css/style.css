@@ -75,3 +75,31 @@ h2 { font-size: 1.4rem; margin-top: 2rem; }
   html { font-size: 17px; }
   h1 { font-size: 1.6rem; }
 }
+
+/* Lesson content */
+.intro { font-size: 1.1rem; }
+dl.keywords dt { font-weight: 700; margin-top: .6rem; }
+dl.keywords dd { margin: 0 0 0 1rem; }
+table { border-collapse: collapse; margin: 1rem 0; width: 100%; background: #fff; }
+th, td { border: 1px solid var(--line); padding: .45rem .7rem; text-align: left; vertical-align: top; }
+th { background: #eaf1fd; }
+.tip { background: #fff8e1; border-radius: 10px; padding: .7rem 1rem; margin: 1rem 0; }
+.figure { text-align: center; margin: 1rem 0; }
+.figure svg { max-width: 100%; height: auto; }
+.figure figcaption { color: var(--muted); font-size: .9rem; }
+details.answer { margin: .5rem 0 1rem; }
+details.answer summary { cursor: pointer; color: var(--brand); font-weight: 700; }
+details.answer > div { background: #eefaf4; border-radius: 10px; padding: .6rem 1rem; margin-top: .4rem; }
+ol.tasks > li { margin-bottom: 1rem; }
+
+/* Quiz */
+.quiz-q { margin: 1.2rem 0; }
+.quiz-q > p:first-child { font-weight: 700; margin-bottom: .4rem; }
+.quiz-q button { display: block; width: 100%; text-align: left; font: inherit; background: #fff; border: 2px solid var(--line); border-radius: 10px; padding: .5rem .8rem; margin: .35rem 0; cursor: pointer; }
+.quiz-q button:hover { border-color: var(--brand); }
+.quiz-q button.right { border-color: var(--accent); background: #e8f8f0; }
+.quiz-q button.wrong { border-color: #d9534f; background: #fdecec; }
+.feedback.right { color: #11744e; font-weight: 700; }
+.feedback.wrong { color: #b52b27; font-weight: 700; }
+#quiz-score { font-weight: 700; }
+.lesson-grid .topic { display: block; color: var(--muted); font-size: .95rem; }

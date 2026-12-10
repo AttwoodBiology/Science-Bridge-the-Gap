@@ -8,5 +8,6 @@ The site is plain HTML and CSS with no build step, published with GitHub Pages f
 - `lessons/lesson-1.html` to `lessons/lesson-8.html`: one page per lesson
 - `css/style.css`: shared styling
 - `js/progress.js`: remembers which lessons a student has finished (stored only in their own browser)
+- `js/quiz.js`: marks the "Check your learning" multiple choice questions
 
-To edit a lesson, open its file in `lessons/` and replace the placeholder text in each section.
+To edit a lesson, open its file in `lessons/` and edit the text inside each section. Each lesson has: What you will learn, Key words, Let's learn, Your turn (with Show answer boxes) and Check your learning (a self-marking quiz).
