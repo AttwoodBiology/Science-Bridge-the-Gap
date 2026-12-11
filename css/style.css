@@ -106,7 +106,7 @@ ol.tasks > li { margin-bottom: 1rem; }
 
 /* ---------- Lesson 1: blue lab theme ---------- */
 body.theme-lab {
-  background: #e6f0ff url(../images/science-pattern.svg) repeat;
+  background: #e6f0ff url(../images/science-pattern.svg?v=20261211e) repeat;
 }
 body.theme-lab .site-header { background: linear-gradient(90deg, #0f2f66, #1d4fa0 55%, #2a6fdb); }
 body.theme-lab h1, body.theme-lab h2, body.theme-lab h3 { color: #0f2f66; }
