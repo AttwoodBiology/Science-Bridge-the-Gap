@@ -46,6 +46,8 @@
   document.body.classList.add("tabs-ready");
 
   var current = -1;
+  var loaded = document.readyState === "complete";
+  window.addEventListener("load", function () { loaded = true; });
   function show(i, scroll) {
     if (i === current) { if (scroll) { bar.scrollIntoView({ behavior: "smooth", block: "start" }); } return; }
     current = i;
@@ -57,7 +59,9 @@
     });
     seen[i] = true;
     try { sessionStorage.setItem(lessonKey, JSON.stringify(seen)); } catch (e) {}
-    if (history.replaceState) { history.replaceState(null, "", "#" + panels[i].id); }
+    // Only change the address after the page has loaded: a hash set during loading
+    // makes the browser jump down to that part of the page.
+    if (loaded && history.replaceState) { history.replaceState(null, "", "#" + panels[i].id); }
     if (scroll) { bar.scrollIntoView({ block: "start" }); }
   }
 
@@ -83,5 +87,15 @@
   });
   window.addEventListener("hashchange", function () { openFor(location.hash.slice(1)); });
 
-  if (!openFor(location.hash.slice(1))) { show(0, false); }
+  // On arrival, open the right page and start at the top of the screen
+  // (unless the link points at something inside a page, like a video).
+  var startId = location.hash.slice(1);
+  var startEl = startId && document.getElementById(startId);
+  var startIsPanel = !startEl || panels.indexOf(startEl) !== -1;
+  if (startEl && !startIsPanel) { openFor(startId); }
+  else {
+    var k0 = startEl ? panels.indexOf(startEl) : 0;
+    show(k0, false);
+    if (startEl) { window.addEventListener("load", function () { setTimeout(function () { window.scrollTo({ top: 0, behavior: "instant" }); }, 0); }); }
+  }
 })();
