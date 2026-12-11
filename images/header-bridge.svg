@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="170" viewBox="0 0 1600 170" preserveAspectRatio="xMidYMax slice">
+<g fill="none" stroke="#fff" stroke-linecap="round">
+<path d="M0 150 H1600" stroke-opacity=".35" stroke-width="3"/>
+<path d="M420 150 Q800 -10 1180 150" stroke-opacity=".28" stroke-width="6"/>
+<path d="M420 150 Q800 30 1180 150" stroke-opacity=".18" stroke-width="3"/>
+<path d="M380 92 H1220" stroke-opacity=".3" stroke-width="5"/>
+<path d="M460 92 V150.0" stroke-opacity=".15" stroke-width="2"/><path d="M500 92 V150.0" stroke-opacity=".15" stroke-width="2"/><path d="M540 92 V150.0" stroke-opacity=".15" stroke-width="2"/><path d="M580 92 V150.0" stroke-opacity=".15" stroke-width="2"/><path d="M620 92 V150.0" stroke-opacity=".15" stroke-width="2"/><path d="M660 92 V150.0" stroke-opacity=".15" stroke-width="2"/><path d="M700 92 V150.0" stroke-opacity=".15" stroke-width="2"/><path d="M740 92 V150.0" stroke-opacity=".15" stroke-width="2"/><path d="M780 92 V150.0" stroke-opacity=".15" stroke-width="2"/><path d="M820 92 V150.0" stroke-opacity=".15" stroke-width="2"/><path d="M860 92 V150.0" stroke-opacity=".15" stroke-width="2"/><path d="M900 92 V150.0" stroke-opacity=".15" stroke-width="2"/><path d="M940 92 V150.0" stroke-opacity=".15" stroke-width="2"/><path d="M980 92 V150.0" stroke-opacity=".15" stroke-width="2"/><path d="M1020 92 V150.0" stroke-opacity=".15" stroke-width="2"/><path d="M1060 92 V150.0" stroke-opacity=".15" stroke-width="2"/><path d="M1100 92 V150.0" stroke-opacity=".15" stroke-width="2"/><path d="M1140 92 V150.0" stroke-opacity=".15" stroke-width="2"/>
+<path d="M380 92 V150 M1220 92 V150" stroke-opacity=".3" stroke-width="8"/>
+</g>
+<g fill="#fff" fill-opacity=".5" font-family="Arial" font-weight="700" font-size="16"><text x="250" y="140">Year 6</text><text x="1290" y="140">Year 7</text></g>
+<g fill="#ffd54a" fill-opacity=".8"><circle cx="120" cy="40" r="2.5"/><circle cx="260" cy="70" r="1.8"/><circle cx="1400" cy="36" r="2.5"/><circle cx="1500" cy="80" r="1.8"/><circle cx="640" cy="26" r="1.6"/><circle cx="980" cy="20" r="2"/></g>
+</svg>

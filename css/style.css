@@ -27,8 +27,18 @@ a:focus, button:focus { outline: 3px solid var(--warn); outline-offset: 2px; }
 
 /* Header and navigation */
 .site-header { background: var(--brand); color: #fff; }
+.site-header::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 18px; background: var(--page-bg, #f6f8fc);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 18' preserveAspectRatio='none'%3E%3Cpath d='M0 18 V10 Q15 0 30 10 T60 10 T90 10 T120 10 V18 Z'/%3E%3C/svg%3E") 0 0 / 120px 18px repeat-x;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 18' preserveAspectRatio='none'%3E%3Cpath d='M0 18 V10 Q15 0 30 10 T60 10 T90 10 T120 10 V18 Z'/%3E%3C/svg%3E") 0 0 / 120px 18px repeat-x; }
 .site-header .inner { max-width: 1000px; margin: 0 auto; padding: .8rem 1.2rem; display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.5rem; }
-.site-title { color: #fff; font-weight: 700; font-size: 1.2rem; text-decoration: none; }
+.site-header { position: relative; background: url(../images/header-bridge.svg?v=20261211f) center bottom 14px / auto 100px no-repeat, linear-gradient(160deg, #0b2452 0%, #143a7d 55%, #2a6fdb 100%); }
+.site-header .inner { padding: 1.4rem 1.2rem 6.4rem; flex-direction: column; align-items: center; text-align: center; }
+.site-title { color: #fff; text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: .1rem; line-height: 1; font-family: "Baloo 2", "Segoe UI", Arial, sans-serif; font-weight: 800; }
+.site-title .t-small { font-size: 1.15rem; letter-spacing: .35em; text-transform: uppercase; color: #ffd54a; padding-left: .35em; }
+.site-title .t-big { font-size: 3.1rem; color: #fff; text-shadow: 0 3px 0 #0b2452, 0 6px 18px rgba(0,0,0,.35); }
+.site-title .t-big b { color: #ffd54a; font-weight: inherit; }
+.site-nav ul { justify-content: center; }
+@media (max-width: 600px) { .site-title .t-big { font-size: 2.1rem; } .site-title .t-small { font-size: .95rem; } }
 .site-nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
 .site-nav a { display: inline-block; color: #fff; text-decoration: none; padding: .25rem .65rem; border-radius: 999px; background: rgba(255,255,255,.15); font-size: .9rem; }
 .site-nav a:hover { background: rgba(255,255,255,.3); }
@@ -106,9 +116,9 @@ ol.tasks > li { margin-bottom: 1rem; }
 
 /* ---------- Lesson 1: blue lab theme ---------- */
 body.theme-lab {
-  background: #e6f0ff url(../images/science-pattern.svg?v=20261211e) repeat;
+  --page-bg: #e6f0ff;
+  background: #e6f0ff url(../images/science-pattern.svg?v=20261211f) repeat;
 }
-body.theme-lab .site-header { background: linear-gradient(90deg, #0f2f66, #1d4fa0 55%, #2a6fdb); }
 body.theme-lab h1, body.theme-lab h2, body.theme-lab h3 { color: #0f2f66; }
 body.theme-lab .box { border-left-color: #2a6fdb; box-shadow: 0 2px 10px rgba(15, 47, 102, .08); }
 body.theme-lab .box.words { border-left-color: #0f2f66; }
