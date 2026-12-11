@@ -31,7 +31,7 @@ a:focus, button:focus { outline: 3px solid var(--warn); outline-offset: 2px; }
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 18' preserveAspectRatio='none'%3E%3Cpath d='M0 18 V10 Q15 0 30 10 T60 10 T90 10 T120 10 V18 Z'/%3E%3C/svg%3E") 0 0 / 120px 18px repeat-x;
           mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 18' preserveAspectRatio='none'%3E%3Cpath d='M0 18 V10 Q15 0 30 10 T60 10 T90 10 T120 10 V18 Z'/%3E%3C/svg%3E") 0 0 / 120px 18px repeat-x; }
 .site-header .inner { max-width: 1000px; margin: 0 auto; padding: .8rem 1.2rem; display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.5rem; }
-.site-header { position: relative; background: url(../images/header-bubbles.svg?v=20261211i) center / cover, repeating-linear-gradient(135deg, rgba(255,255,255,.05) 0 14px, transparent 14px 28px), linear-gradient(90deg, #0f2f66, #1d4fa0 55%, #2a6fdb); }
+.site-header { position: relative; background: url(../images/header-bubbles.svg?v=20261211j) center / cover, repeating-linear-gradient(135deg, rgba(255,255,255,.05) 0 14px, transparent 14px 28px), linear-gradient(90deg, #0f2f66, #1d4fa0 55%, #2a6fdb); }
 .site-header .inner { padding: 1.3rem 1.2rem 2.2rem; }
 .site-title { flex-basis: 100%; display: flex; align-items: center; gap: 1rem; color: #fff; text-decoration: none; line-height: 1; font-family: "Lilita One", "Segoe UI", Arial, sans-serif; }
 .site-title .tile { display: inline-grid; grid-template-rows: auto 1fr auto; width: 78px; height: 78px; background: #fff; color: #0f2f66; border-radius: 10px; padding: .3rem .45rem; box-shadow: 4px 4px 0 #ffd54a; transform: rotate(-6deg); flex: none; }
@@ -120,7 +120,7 @@ ol.tasks > li { margin-bottom: 1rem; }
 /* ---------- Lesson 1: blue lab theme ---------- */
 body.theme-lab {
   --page-bg: #e6f0ff;
-  background: #e6f0ff url(../images/science-pattern.svg?v=20261211i) repeat;
+  background: #e6f0ff url(../images/science-pattern.svg?v=20261211j) repeat;
 }
 body.theme-lab h1, body.theme-lab h2, body.theme-lab h3 { color: #0f2f66; }
 body.theme-lab .box { border-left-color: #2a6fdb; box-shadow: 0 2px 10px rgba(15, 47, 102, .08); }
@@ -355,7 +355,7 @@ main h1 { font-size: 2.5rem; }
 .site-nav a.nav-l8[aria-current="page"] { color: #3a2a00; }
 
 /* Home page */
-body.theme-home { --page-bg: #eef3fb; background: #eef3fb url(../images/science-pattern.svg?v=20261211i) repeat; }
+body.theme-home { --page-bg: #eef3fb; background: #eef3fb url(../images/science-pattern.svg?v=20261211j) repeat; }
 .theme-home h1 { text-align: center; color: #0f2f66; font-size: 2.6rem; margin-top: 1rem; }
 .intro-card { border: 0; border-top: 6px solid #ffd54a; box-shadow: 0 6px 20px rgba(15,47,102,.12); font-size: 1.08rem; }
 .intro-lead { font-family: "Lilita One", "Segoe UI", Arial, sans-serif; font-size: 1.6rem; color: #0f2f66; margin-top: 0; }
@@ -377,13 +377,13 @@ body.theme-home { --page-bg: #eef3fb; background: #eef3fb url(../images/science-
 .lesson-grid a.lcard.done .done-tag { display: block; }
 
 /* Lesson colour themes for lessons 2-8 (same layout as Lesson 1's blue theme) */
-body.t2 { --brand: #6a3fc9; --brand-dark: #3b1f7a; --t-light: #9b7be6; --t-lighter: #c3aef5; --page-bg: #f0ebfc; --t-tip: #e8e0fa; --t-th: #e1d6fa; background: #f0ebfc url(../images/science-pattern-2.svg?v=20261211i) repeat; }
-body.t3 { --brand: #0b8577; --brand-dark: #064f47; --t-light: #3fb8a9; --t-lighter: #8fdcd2; --page-bg: #e5f6f3; --t-tip: #d6f0ec; --t-th: #cdebe6; background: #e5f6f3 url(../images/science-pattern-3.svg?v=20261211i) repeat; }
-body.t4 { --brand: #d4621a; --brand-dark: #7a3408; --t-light: #f0955a; --t-lighter: #f7c39f; --page-bg: #fdf0e6; --t-tip: #fbe3d2; --t-th: #f9dcc8; background: #fdf0e6 url(../images/science-pattern-4.svg?v=20261211i) repeat; }
-body.t5 { --brand: #23813f; --brand-dark: #124a23; --t-light: #5cb874; --t-lighter: #a5dbb2; --page-bg: #e8f5ea; --t-tip: #d9eedd; --t-th: #d0ead6; background: #e8f5ea url(../images/science-pattern-5.svg?v=20261211i) repeat; }
-body.t6 { --brand: #c2306a; --brand-dark: #6e1239; --t-light: #e56c9b; --t-lighter: #f3b0ca; --page-bg: #fceaf1; --t-tip: #f9dbe7; --t-th: #f7d0df; background: #fceaf1 url(../images/science-pattern-6.svg?v=20261211i) repeat; }
-body.t7 { --brand: #c62f2f; --brand-dark: #6e1414; --t-light: #e86a6a; --t-lighter: #f4b0b0; --page-bg: #fceaea; --t-tip: #f9dbdb; --t-th: #f7d0d0; background: #fceaea url(../images/science-pattern-7.svg?v=20261211i) repeat; }
-body.t8 { --brand: #9a6b00; --brand-dark: #5c4000; --t-light: #e0a100; --t-lighter: #f5c842; --page-bg: #fdf6dc; --t-tip: #fbefc4; --t-th: #f9e9b0; background: #fdf6dc url(../images/science-pattern-8.svg?v=20261211i) repeat; }
+body.t2 { --brand: #6a3fc9; --brand-dark: #3b1f7a; --t-light: #9b7be6; --t-lighter: #c3aef5; --page-bg: #f0ebfc; --t-tip: #e8e0fa; --t-th: #e1d6fa; background: #f0ebfc url(../images/science-pattern-2.svg?v=20261211j) repeat; }
+body.t3 { --brand: #0b8577; --brand-dark: #064f47; --t-light: #3fb8a9; --t-lighter: #8fdcd2; --page-bg: #e5f6f3; --t-tip: #d6f0ec; --t-th: #cdebe6; background: #e5f6f3 url(../images/science-pattern-3.svg?v=20261211j) repeat; }
+body.t4 { --brand: #d4621a; --brand-dark: #7a3408; --t-light: #f0955a; --t-lighter: #f7c39f; --page-bg: #fdf0e6; --t-tip: #fbe3d2; --t-th: #f9dcc8; background: #fdf0e6 url(../images/science-pattern-4.svg?v=20261211j) repeat; }
+body.t5 { --brand: #23813f; --brand-dark: #124a23; --t-light: #5cb874; --t-lighter: #a5dbb2; --page-bg: #e8f5ea; --t-tip: #d9eedd; --t-th: #d0ead6; background: #e8f5ea url(../images/science-pattern-5.svg?v=20261211j) repeat; }
+body.t6 { --brand: #c2306a; --brand-dark: #6e1239; --t-light: #e56c9b; --t-lighter: #f3b0ca; --page-bg: #fceaf1; --t-tip: #f9dbe7; --t-th: #f7d0df; background: #fceaf1 url(../images/science-pattern-6.svg?v=20261211j) repeat; }
+body.t7 { --brand: #c62f2f; --brand-dark: #6e1414; --t-light: #e86a6a; --t-lighter: #f4b0b0; --page-bg: #fceaea; --t-tip: #f9dbdb; --t-th: #f7d0d0; background: #fceaea url(../images/science-pattern-7.svg?v=20261211j) repeat; }
+body.t8 { --brand: #9a6b00; --brand-dark: #5c4000; --t-light: #e0a100; --t-lighter: #f5c842; --page-bg: #fdf6dc; --t-tip: #fbefc4; --t-th: #f9e9b0; background: #fdf6dc url(../images/science-pattern-8.svg?v=20261211j) repeat; }
 body.theme-lesson h1, body.theme-lesson h2, body.theme-lesson h3 { color: var(--brand-dark); }
 body.theme-lesson .box { border-left-color: var(--brand); box-shadow: 0 2px 10px rgba(0, 0, 0, .07); }
 body.theme-lesson .box.words, body.theme-lesson .box.activity, body.theme-lesson .box.exam { border-left-color: var(--brand-dark); }
