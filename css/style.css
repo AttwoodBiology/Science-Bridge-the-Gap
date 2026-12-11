@@ -301,7 +301,6 @@ html { scroll-behavior: smooth; }
 .exam-fig svg { width: 100%; max-width: 520px; }
 .exam.locked .mark-scheme { display: none; }
 .exam-unlock { margin-top: 1rem; padding: 1rem; border-radius: 12px; background: #eef4fc; text-align: center; }
-.exam-unlock .book-check { display: block; margin: .4rem 0 .8rem; font-size: .95rem; }
 .exam-unlock .btn[disabled] { opacity: .5; cursor: not-allowed; }
 .exam-total { font-weight: 700; text-align: right; color: #0f2f66; font-size: 1.1rem; }
 

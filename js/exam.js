@@ -1,11 +1,9 @@
-/* Exam questions: keep the mark schemes hidden until every question has an answer
-   (or the student says they answered in their exercise book). */
+/* Exam questions: keep the mark schemes hidden until every question has an answer. */
 (function () {
   var exam = document.querySelector('.exam');
   var btn = document.getElementById('exam-show');
   if (!exam || !btn) return;
   var progress = document.getElementById('exam-progress');
-  var book = document.getElementById('exam-book');
   var questions = Array.prototype.slice.call(exam.querySelectorAll('.exam-q'));
   exam.classList.add('locked');
 
@@ -19,7 +17,7 @@
   function update() {
     if (!exam.classList.contains('locked')) return;
     var done = questions.filter(answered).length;
-    var ready = done === questions.length || (book && book.checked);
+    var ready = done === questions.length;
     btn.disabled = !ready;
     progress.textContent = ready
       ? 'Well done! Now click the button to see the mark scheme.'
@@ -38,7 +36,6 @@
       if (s) s.textContent = 'Mark scheme';
     });
     btn.hidden = true;
-    if (book) book.parentNode.hidden = true;
     progress.textContent = 'The mark scheme is now under each question. Scroll up and mark your answers.';
     var first = exam.querySelector('.exam-q');
     if (first) first.scrollIntoView({ behavior: 'smooth', block: 'start' });
